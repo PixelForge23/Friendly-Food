@@ -9,12 +9,12 @@
    1. CATEGORIES (all 30 requested)
 ------------------------------------------------------------------------- */
 const CATEGORIES = [
-  { id:'north-indian-veg', name:'North Indian Vegetarian', emoji:'🥘' },
-  { id:'south-indian-veg', name:'South Indian Vegetarian', emoji:'🥥' },
-  { id:'telangana',        name:'Telangana Special',       emoji:'🌶️' },
-  { id:'andhra',           name:'Andhra Pradesh Special',  emoji:'🌶️' },
-  { id:'breakfast',        name:'Indian Breakfast',        emoji:'🍳' },
-  { id:'lunch',            name:'Indian Lunch',            emoji:'🍱' },
+  { id:'north-indian-veg', name:'North Indian Vegetarian',  },
+  { id:'south-indian-veg', name:'South Indian Vegetarian', },
+  { id:'telangana',        name:'Telangana Special',       },
+  { id:'andhra',           name:'Andhra Pradesh Special',  },
+  { id:'breakfast',        name:'Indian Breakfast',         },
+  { id:'lunch',            name:'Indian Lunch',             },
   { id:'dinner',           name:'Indian Dinner',           emoji:'🍽️' },
   { id:'rice',             name:'Rice Recipes',            emoji:'🍚' },
   { id:'biryani',          name:'Biryani Recipes',         emoji:'🍛' },
