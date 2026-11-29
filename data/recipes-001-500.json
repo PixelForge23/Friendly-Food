@@ -1,1 +1,1318 @@
-
+[
+  {
+    "id": 1,
+    "name": "Paneer Butter Masala",
+    "category": "paneer",
+    "diet": "veg",
+    "prep": "15 min",
+    "cook": "25 min",
+    "serves": "4",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Paneer – 300 g",
+      "Tomatoes – 4 medium",
+      "Onion – 1 medium",
+      "Cashews – 12",
+      "Butter – 3 tbsp",
+      "Ginger-garlic paste – 1 tbsp",
+      "Chilli powder – 1 tsp",
+      "Garam masala – ½ tsp",
+      "Kasuri methi – 1 tsp",
+      "Fresh cream – ¼ cup",
+      "Salt – 1 tsp",
+      "Water – 1 cup"
+    ],
+    "steps": [
+      "Roughly chop the tomatoes and onion.",
+      "Boil tomatoes, onion and cashews with ½ cup water for 8 minutes until soft.",
+      "Cool completely, then blend into a smooth purée.",
+      "Melt butter in a wide pan over medium heat.",
+      "Add ginger-garlic paste and cook for 1 minute until the raw smell goes.",
+      "Pour in the tomato purée and cook for 8 minutes, stirring, until it darkens slightly.",
+      "Stir in chilli powder, garam masala and salt.",
+      "Add the remaining water, bring to a simmer, then slide in the paneer cubes.",
+      "Simmer gently for 5 minutes so the paneer absorbs the gravy.",
+      "Crush the kasuri methi between your palms, stir it in with the cream, and serve with naan or rice."
+    ],
+    "tips": [
+      "Use a wide pan so the purée reduces faster without splattering.",
+      "Soak the paneer cubes in warm salted water for 5 minutes before adding them to keep them soft."
+    ],
+    "subs": [
+      "No cashews: use 2 tbsp melon seeds or 3 tbsp thick curd.",
+      "No cream: use 3 tbsp full-fat milk whisked with ½ tsp cornflour."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Palak Paneer",
+    "category": "paneer",
+    "diet": "veg",
+    "prep": "15 min",
+    "cook": "20 min",
+    "serves": "4",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Spinach – 500 g",
+      "Paneer – 250 g",
+      "Onion – 1 medium",
+      "Tomato – 1 medium",
+      "Ginger – 1 inch piece",
+      "Garlic – 4 cloves",
+      "Green chillies – 2",
+      "Cumin seeds – ½ tsp",
+      "Garam masala – ½ tsp",
+      "Oil – 2 tbsp",
+      "Salt – 1 tsp"
+    ],
+    "steps": [
+      "Wash the spinach in several changes of water until no grit remains.",
+      "Blanch in boiling water for 2 minutes, then transfer straight to cold water.",
+      "Drain, squeeze out excess water, and blend with the green chillies into a purée.",
+      "Heat oil in a pan and add cumin seeds; let them crackle.",
+      "Add chopped onion, ginger and garlic and cook until the onion turns translucent.",
+      "Add chopped tomato and cook until it breaks down, about 4 minutes.",
+      "Stir in the spinach purée, salt and garam masala; cook for 3 minutes.",
+      "Add the paneer cubes and simmer gently for 5 minutes.",
+      "Taste and adjust salt.",
+      "Serve hot with roti or paratha."
+    ],
+    "tips": [
+      "Blanching then shocking in cold water keeps the spinach bright green.",
+      "Do not boil the purée hard after adding paneer — the paneer turns rubbery."
+    ],
+    "subs": [
+      "Swap paneer for 1 cup boiled chickpeas.",
+      "Use mustard oil instead of vegetable oil for a stronger north Indian flavour."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Shahi Paneer",
+    "category": "paneer",
+    "diet": "veg",
+    "prep": "15 min",
+    "cook": "25 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Paneer – 300 g",
+      "Onion – 2 medium",
+      "Tomato – 2 medium",
+      "Cashews – 15",
+      "Curd – ¼ cup",
+      "Ginger-garlic paste – 1 tbsp",
+      "Cardamom – 2 pods",
+      "Chilli powder – ½ tsp",
+      "Garam masala – ½ tsp",
+      "Butter – 2 tbsp",
+      "Cream – ¼ cup",
+      "Salt – 1 tsp"
+    ],
+    "steps": [
+      "Boil the onion, tomato and cashews in 1 cup water until soft, about 8 minutes.",
+      "Cool and blend into a smooth, thick paste.",
+      "Heat butter in a pan and add the cardamom pods.",
+      "Add ginger-garlic paste and cook for 1 minute.",
+      "Add the blended paste and cook for 7 minutes, stirring, until it thickens and smells nutty.",
+      "Lower the heat and add whisked curd slowly, stirring constantly to prevent splitting.",
+      "Stir in chilli powder, garam masala and salt.",
+      "Add the paneer cubes and simmer for 5 minutes.",
+      "Turn off the heat and stir in the cream.",
+      "Serve with naan or pulao."
+    ],
+    "tips": [
+      "Whisk the curd with a fork and add it off the boil to avoid curdling.",
+      "For a richer colour, add a pinch of Kashmiri chilli powder at the end."
+    ],
+    "subs": [
+      "No cashews: use 2 tbsp sunflower seeds soaked in warm water.",
+      "Vegan: use coconut cream instead of dairy cream and oil instead of butter."
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Matar Paneer",
+    "category": "paneer",
+    "diet": "veg",
+    "prep": "15 min",
+    "cook": "20 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Paneer – 250 g",
+      "Green peas – 1 cup",
+      "Onion – 2 medium",
+      "Tomato – 2 medium",
+      "Ginger-garlic paste – 1 tsp",
+      "Cumin seeds – ½ tsp",
+      "Chilli powder – 1 tsp",
+      "Coriander powder – 1 tsp",
+      "Garam masala – ½ tsp",
+      "Oil – 2 tbsp",
+      "Salt – 1 tsp",
+      "Water – 1 cup"
+    ],
+    "steps": [
+      "Cut the paneer into 2 cm cubes.",
+      "Heat oil in a pan and add cumin seeds.",
+      "Add chopped onion and fry until light golden.",
+      "Add ginger-garlic paste and cook for 1 minute.",
+      "Add chopped tomatoes and cook until they turn soft and pulpy.",
+      "Stir in chilli powder and coriander powder.",
+      "Add the peas, salt and water; cover and cook until the peas are tender, about 7 minutes.",
+      "Add the paneer cubes and simmer for 5 minutes.",
+      "Sprinkle garam masala and mix gently.",
+      "Serve with roti, paratha or rice."
+    ],
+    "tips": [
+      "Frozen peas need only 3–4 minutes; add them later than fresh peas.",
+      "Mash a few peas against the pan to naturally thicken the gravy."
+    ],
+    "subs": [
+      "Use tofu instead of paneer for a vegan version.",
+      "Replace peas with sweet corn kernels."
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Paneer Bhurji",
+    "category": "paneer",
+    "diet": "veg",
+    "prep": "10 min",
+    "cook": "15 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Paneer – 300 g",
+      "Onion – 2 medium",
+      "Tomato – 2 medium",
+      "Capsicum – 1 small",
+      "Green chillies – 2",
+      "Ginger-garlic paste – 1 tsp",
+      "Turmeric – ¼ tsp",
+      "Chilli powder – ½ tsp",
+      "Cumin seeds – ½ tsp",
+      "Oil – 2 tbsp",
+      "Salt – ¾ tsp",
+      "Coriander leaves – 2 tbsp"
+    ],
+    "steps": [
+      "Crumble the paneer with your fingers into uneven small pieces.",
+      "Heat oil in a pan and add cumin seeds.",
+      "Add chopped green chillies and onion; sauté until soft.",
+      "Add ginger-garlic paste and cook for 1 minute.",
+      "Add chopped tomatoes and cook until they soften, about 4 minutes.",
+      "Stir in turmeric, chilli powder and salt.",
+      "Add the diced capsicum and cook for 3 minutes so it stays slightly crunchy.",
+      "Add the crumbled paneer and mix gently.",
+      "Cook for 3 minutes only — longer cooking makes it dry.",
+      "Garnish with coriander and serve with pav, roti or toast."
+    ],
+    "tips": [
+      "Crumble the paneer just before cooking so it does not dry out.",
+      "A squeeze of lemon at the end lifts the whole dish."
+    ],
+    "subs": [
+      "Use scrambled tofu instead of paneer.",
+      "Add ½ cup boiled peas for extra bulk."
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dal Makhani",
+    "category": "dal",
+    "diet": "veg",
+    "prep": "8 hrs soaking",
+    "cook": "90 min",
+    "serves": "5",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Whole black urad dal – 1 cup",
+      "Rajma – ¼ cup",
+      "Onion – 1 large",
+      "Tomato purée – 1 cup",
+      "Ginger-garlic paste – 1 tbsp",
+      "Butter – 3 tbsp",
+      "Cream – ¼ cup",
+      "Chilli powder – 1 tsp",
+      "Garam masala – ½ tsp",
+      "Salt – 1½ tsp",
+      "Water – 5 cups"
+    ],
+    "steps": [
+      "Wash the urad dal and rajma in several changes of water.",
+      "Soak both together overnight in plenty of water.",
+      "Drain, then pressure-cook with 5 cups fresh water until very soft, about 8–10 whistles.",
+      "Mash a small portion of the cooked dal against the side of the pot to thicken it.",
+      "Heat butter in a heavy pan and add the finely chopped onion.",
+      "Cook until golden, then add ginger-garlic paste and cook 1 minute.",
+      "Add tomato purée and chilli powder; cook until the fat separates, about 8 minutes.",
+      "Add the cooked dal with its liquid, salt and garam masala.",
+      "Simmer very gently for 45 minutes, stirring regularly and topping up with hot water as needed.",
+      "Stir in the cream and a small knob of butter just before serving."
+    ],
+    "tips": [
+      "The long, slow simmer is what makes dal makhani creamy — do not rush it.",
+      "Stir from the bottom so the dal does not catch and burn."
+    ],
+    "subs": [
+      "No rajma: use an extra ¼ cup urad dal.",
+      "For a lighter version, halve the butter and cream."
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Dal Tadka",
+    "category": "dal",
+    "diet": "veg",
+    "prep": "10 min",
+    "cook": "25 min",
+    "serves": "4",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Toor dal – 1 cup (200 g)",
+      "Onion – 1 medium",
+      "Tomato – 1 medium",
+      "Turmeric – ½ tsp",
+      "Salt – 1 tsp",
+      "Water – 3 cups",
+      "Ghee – 2 tbsp",
+      "Cumin seeds – 1 tsp",
+      "Garlic – 5 cloves",
+      "Dried red chillies – 2",
+      "Hing – 1 pinch",
+      "Curry leaves – 6"
+    ],
+    "steps": [
+      "Wash the toor dal until the water runs mostly clear.",
+      "Add the dal, turmeric and water to a pressure cooker.",
+      "Cook for 3–4 whistles until completely soft.",
+      "Mash the cooked dal with a ladle until smooth.",
+      "Heat ghee in a small pan for the tempering.",
+      "Add cumin seeds, sliced garlic, dried red chillies, hing and curry leaves.",
+      "When the garlic turns light golden, add chopped onion and tomato.",
+      "Cook until the onion softens and the tomato collapses.",
+      "Pour the entire tempering into the dal and stir.",
+      "Add salt, adjust thickness with hot water, simmer for 5 minutes and serve with rice."
+    ],
+    "tips": [
+      "Mash the dal while it is still hot — it smooths out much more easily.",
+      "Add the salt after pressure-cooking so the dal cooks faster."
+    ],
+    "subs": [
+      "Use masoor dal for a faster-cooking version.",
+      "Replace ghee with oil for a dairy-free tadka."
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Chole Masala",
+    "category": "veg-curries",
+    "diet": "veg",
+    "prep": "8 hrs soaking",
+    "cook": "40 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Dried chickpeas – 2 cups",
+      "Onion – 2 medium",
+      "Tomato – 2 medium",
+      "Ginger-garlic paste – 1 tbsp",
+      "Chole masala – 2 tbsp",
+      "Chilli powder – 1 tsp",
+      "Turmeric – ¼ tsp",
+      "Cumin seeds – ½ tsp",
+      "Oil – 3 tbsp",
+      "Salt – 1½ tsp",
+      "Water – 4 cups",
+      "Coriander leaves – 2 tbsp"
+    ],
+    "steps": [
+      "Wash the chickpeas and soak overnight in plenty of water.",
+      "Drain and pressure-cook with 4 cups water and salt until tender, about 6–7 whistles.",
+      "Reserve the cooking liquid — it thickens the gravy.",
+      "Heat oil in a pan and add cumin seeds.",
+      "Add chopped onions and fry until golden brown.",
+      "Add ginger-garlic paste and cook for 1 minute.",
+      "Add chopped tomatoes and cook until soft and pulpy.",
+      "Stir in chole masala, chilli powder and turmeric.",
+      "Add the cooked chickpeas with 1 cup of the cooking liquid.",
+      "Simmer for 15 minutes, mashing a few chickpeas to thicken, then garnish with coriander."
+    ],
+    "tips": [
+      "A tea bag added to the cooking water gives the chickpeas a deep colour.",
+      "Mashing some chickpeas is what makes the gravy cling rather than run."
+    ],
+    "subs": [
+      "Use canned chickpeas to skip soaking — reduce the salt by half.",
+      "Add 1 tsp amchur if you like a sour edge."
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Rajma Masala",
+    "category": "veg-curries",
+    "diet": "veg",
+    "prep": "8 hrs soaking",
+    "cook": "40 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Kidney beans (rajma) – 1½ cups",
+      "Onion – 2 medium",
+      "Tomato – 3 medium",
+      "Ginger-garlic paste – 1 tbsp",
+      "Cumin seeds – ½ tsp",
+      "Chilli powder – 1 tsp",
+      "Coriander powder – 1 tsp",
+      "Turmeric – ¼ tsp",
+      "Garam masala – ½ tsp",
+      "Oil – 3 tbsp",
+      "Salt – 1½ tsp",
+      "Water – 4 cups"
+    ],
+    "steps": [
+      "Wash and soak the rajma overnight.",
+      "Drain and pressure-cook with fresh water until completely tender — the beans should mash easily.",
+      "Heat oil in a pan and add cumin seeds.",
+      "Add chopped onions and fry until deep golden.",
+      "Add ginger-garlic paste and cook for 1 minute.",
+      "Add chopped tomatoes and cook until they break down completely.",
+      "Stir in chilli powder, coriander powder, turmeric and salt.",
+      "Add the cooked rajma with 1 cup of its cooking liquid.",
+      "Simmer for 15 minutes, mashing a few beans against the pan to thicken.",
+      "Sprinkle garam masala and serve with steamed rice."
+    ],
+    "tips": [
+      "Old rajma can take much longer to soften — always soak overnight and never skip the pressure cooker.",
+      "Do not add salt to the soaking water; it slows softening."
+    ],
+    "subs": [
+      "Use canned kidney beans, rinsed, to cut the cooking time to 20 minutes.",
+      "Swap half the rajma for black-eyed beans."
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Aloo Gobi",
+    "category": "veg-curries",
+    "diet": "veg",
+    "prep": "15 min",
+    "cook": "25 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Potatoes – 3 medium",
+      "Cauliflower – 400 g",
+      "Onion – 1 medium",
+      "Tomato – 1 medium",
+      "Ginger-garlic paste – 1 tsp",
+      "Chilli powder – 1 tsp",
+      "Turmeric – ½ tsp",
+      "Coriander powder – 1 tsp",
+      "Cumin seeds – ½ tsp",
+      "Oil – 3 tbsp",
+      "Salt – 1 tsp",
+      "Coriander leaves – 2 tbsp"
+    ],
+    "steps": [
+      "Wash and peel the potatoes; cut into 2 cm cubes.",
+      "Break the cauliflower into even florets and rinse well.",
+      "Heat oil in a pan and add cumin seeds.",
+      "Add chopped onion and fry until soft.",
+      "Add ginger-garlic paste and chopped tomato.",
+      "Stir in turmeric, chilli powder and coriander powder.",
+      "Add the potatoes and salt and mix to coat.",
+      "Add the cauliflower and toss gently so the florets do not break.",
+      "Cover and cook on low heat for 12–15 minutes, stirring occasionally, until both vegetables are tender.",
+      "Garnish with coriander and serve with chapati."
+    ],
+    "tips": [
+      "Cut the potatoes and cauliflower to similar sizes so they finish cooking together.",
+      "Keep the lid on and resist stirring too often — that is how the florets stay whole."
+    ],
+    "subs": [
+      "Add ½ cup green peas for a mixed vegetable version.",
+      "Use ghee instead of oil for a richer finish."
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Baingan Bharta",
+    "category": "veg-curries",
+    "diet": "veg",
+    "prep": "15 min",
+    "cook": "30 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Large aubergine – 1 (about 500 g)",
+      "Onion – 2 medium",
+      "Tomatoes – 2 medium",
+      "Green chillies – 2",
+      "Garlic – 5 cloves",
+      "Ginger – 1 tsp grated",
+      "Chilli powder – ½ tsp",
+      "Cumin seeds – ½ tsp",
+      "Oil – 3 tbsp",
+      "Salt – 1 tsp",
+      "Coriander leaves – 2 tbsp"
+    ],
+    "steps": [
+      "Wash and dry the aubergine thoroughly.",
+      "Roast it directly over a flame (or in a 220°C oven) until the skin is charred and the flesh collapses.",
+      "Cool, then peel off the charred skin and mash the flesh roughly.",
+      "Heat oil in a pan and add cumin seeds.",
+      "Add chopped garlic and ginger and fry for 30 seconds.",
+      "Add chopped onions and cook until golden.",
+      "Add green chillies and tomatoes and cook until the tomatoes soften.",
+      "Stir in chilli powder and salt.",
+      "Add the mashed aubergine and cook for 8–10 minutes, stirring, until the mixture is thick and glossy.",
+      "Garnish with coriander and serve with roti."
+    ],
+    "tips": [
+      "Roasting over a flame gives the smoky flavour that defines this dish.",
+      "Drain any watery liquid from the mashed flesh before cooking."
+    ],
+    "subs": [
+      "Grill the aubergine under a hot broiler if you have no gas flame.",
+      "Add ½ cup boiled peas for extra texture."
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Bhindi Masala",
+    "category": "veg-curries",
+    "diet": "veg",
+    "prep": "15 min",
+    "cook": "20 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Okra (bhindi) – 500 g",
+      "Onion – 2 medium",
+      "Tomato – 1 medium",
+      "Ginger-garlic paste – 1 tsp",
+      "Chilli powder – 1 tsp",
+      "Coriander powder – 1 tsp",
+      "Turmeric – ¼ tsp",
+      "Cumin seeds – ½ tsp",
+      "Oil – 3 tbsp",
+      "Salt – 1 tsp"
+    ],
+    "steps": [
+      "Wash the okra and dry it completely with a cloth — any water makes it sticky.",
+      "Trim the tops and tails and cut into 1-inch pieces.",
+      "Heat 1 tbsp oil and sauté the okra until lightly browned; remove and set aside.",
+      "Heat the remaining oil and add cumin seeds.",
+      "Add chopped onion and fry until soft.",
+      "Add ginger-garlic paste and chopped tomato.",
+      "Stir in chilli powder, coriander powder, turmeric and salt.",
+      "Cook until the tomato softens, about 4 minutes.",
+      "Return the okra to the pan and cook uncovered for 6–8 minutes until tender.",
+      "Serve with chapati or rice."
+    ],
+    "tips": [
+      "Dry the okra thoroughly — this is the single most important step.",
+      "Cook uncovered so steam escapes and the okra stays firm."
+    ],
+    "subs": [
+      "Add 1 tbsp amchur for a tangy version.",
+      "Mix in ½ cup cooked potato cubes for a heartier dish."
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Masala Dosa",
+    "category": "south-indian-veg",
+    "diet": "veg",
+    "prep": "15 min (plus batter)",
+    "cook": "20 min",
+    "serves": "4 dosas",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Dosa batter – 2 cups (480 ml)",
+      "Potatoes – 3 medium",
+      "Onion – 1 medium",
+      "Green chillies – 2",
+      "Mustard seeds – ½ tsp",
+      "Urad dal – 1 tsp",
+      "Curry leaves – 8",
+      "Turmeric – ¼ tsp",
+      "Oil – 2 tbsp",
+      "Salt – 1 tsp",
+      "Water – ¼ cup"
+    ],
+    "steps": [
+      "Boil the potatoes until soft, then peel and mash them roughly.",
+      "Heat oil in a pan and add mustard seeds.",
+      "When the seeds crackle, add urad dal, curry leaves, sliced onion and green chillies.",
+      "Sauté until the onion turns translucent.",
+      "Add turmeric, salt and the mashed potatoes.",
+      "Add the water and cook for 3 minutes until the masala holds together.",
+      "Heat a flat dosa tawa until a drop of water sizzles and evaporates.",
+      "Spread one ladle of batter in a thin circle from the centre outwards.",
+      "Drizzle oil around the edges and cook until the dosa is crisp and golden.",
+      "Place the potato masala on one half, fold, and serve with coconut chutney."
+    ],
+    "tips": [
+      "The tawa must be very hot before the first dosa and wiped with a little oil between dosas.",
+      "Do not stir the batter — ladle from the top so it stays aerated."
+    ],
+    "subs": [
+      "Use store-bought dosa batter to skip fermentation.",
+      "Add 1 tbsp ghee instead of oil for a restaurant-style finish."
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Idli with Coconut Chutney",
+    "category": "breakfast",
+    "diet": "veg",
+    "prep": "15 min (plus soaking)",
+    "cook": "12 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Idli rice – 2 cups (400 g)",
+      "Urad dal – ½ cup (100 g)",
+      "Fenugreek seeds – ¼ tsp",
+      "Salt – 1 tsp",
+      "Water – as needed",
+      "Fresh coconut – 1 cup grated",
+      "Roasted chana dal – 2 tbsp",
+      "Green chillies – 2",
+      "Ginger – 1 inch piece",
+      "Mustard seeds – ½ tsp",
+      "Curry leaves – 6",
+      "Oil – 1 tsp"
+    ],
+    "steps": [
+      "Wash the rice and urad dal separately in several changes of water.",
+      "Soak the rice for 4–6 hours, and the urad dal with fenugreek for 4 hours.",
+      "Grind the urad dal first to a fluffy batter, then grind the rice coarsely.",
+      "Combine both with salt and mix with your hand for a minute to help fermentation.",
+      "Ferment for 8–12 hours in a warm place until the batter rises and smells slightly sour.",
+      "Grease the idli moulds and pour the batter into each cavity, filling three-quarters full.",
+      "Steam for 10–12 minutes, then rest for 2 minutes before unmoulding.",
+      "For the chutney, grind coconut, roasted chana dal, green chillies, ginger, salt and ½ cup water.",
+      "Heat oil and add mustard seeds and curry leaves; pour over the chutney.",
+      "Serve the hot idlis with the chutney."
+    ],
+    "tips": [
+      "In cold weather, place the batter in a warm oven with the light on to help it ferment.",
+      "Never fill idli moulds to the brim — the batter needs room to rise."
+    ],
+    "subs": [
+      "Use idli rava instead of whole rice for a softer texture.",
+      "Add 1 tbsp cooked rice to the batter while grinding for extra softness."
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Medu Vada",
+    "category": "breakfast",
+    "diet": "veg",
+    "prep": "4 hrs soaking",
+    "cook": "20 min",
+    "serves": "10 vadas",
+    "image": null,
+    "ingredients": [
+      "Urad dal – 1 cup (200 g)",
+      "Green chillies – 2",
+      "Ginger – 1 inch piece",
+      "Black pepper – ½ tsp",
+      "Cumin seeds – ½ tsp",
+      "Curry leaves – 10",
+      "Onion – 1 small",
+      "Salt – 1 tsp",
+      "Rice flour – 1 tbsp",
+      "Oil – for deep frying"
+    ],
+    "steps": [
+      "Wash the urad dal and soak for 4 hours.",
+      "Drain completely — no water should remain.",
+      "Grind with very little water into a thick, fluffy batter.",
+      "Add chopped green chillies, ginger, pepper and cumin.",
+      "Mix in chopped onion, curry leaves and salt.",
+      "If the batter feels loose, add the rice flour and mix again.",
+      "Heat oil over medium heat until a drop of batter rises immediately.",
+      "Wet your hand, place a portion of batter on it, flatten and make a hole in the centre.",
+      "Slide carefully into the oil and fry until golden on both sides.",
+      "Drain on paper and serve with coconut chutney and sambar."
+    ],
+    "tips": [
+      "A stiff batter is essential — if it is runny the vadas will break apart.",
+      "Fry on medium heat so the centre cooks through before the outside burns."
+    ],
+    "subs": [
+      "Add 1 tbsp curd to the batter for a softer vada.",
+      "Mix in 2 tbsp grated coconut for a richer flavour."
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Lemon Rice",
+    "category": "rice",
+    "diet": "veg",
+    "prep": "10 min",
+    "cook": "15 min",
+    "serves": "3",
+    "image": null,
+    "ingredients": [
+      "Cooked rice – 3 cups (450 g)",
+      "Lemon juice – 3 tbsp",
+      "Peanuts – ¼ cup (35 g)",
+      "Green chillies – 2",
+      "Dried red chilli – 1",
+      "Mustard seeds – ½ tsp",
+      "Urad dal – 1 tsp",
+      "Chana dal – 1 tsp",
+      "Turmeric – ½ tsp",
+      "Curry leaves – 10",
+      "Oil – 2 tbsp",
+      "Salt – 1 tsp"
+    ],
+    "steps": [
+      "Cook the rice and spread it on a wide plate to cool completely.",
+      "Heat oil in a pan and add mustard seeds.",
+      "When they crackle, add urad dal, chana dal and peanuts.",
+      "Fry until the peanuts are crisp and the dals turn golden.",
+      "Add the dried red chilli, slit green chillies and curry leaves.",
+      "Stir in turmeric and salt and turn off the heat.",
+      "Add the lemon juice to the tempering and mix.",
+      "Add the cooled rice and fold gently until evenly coated.",
+      "Rest for 5 minutes so the flavours absorb.",
+      "Serve at room temperature."
+    ],
+    "tips": [
+      "Use cooled rice — hot rice turns mushy when mixed.",
+      "Add the lemon juice off the heat so it keeps its fresh tang."
+    ],
+    "subs": [
+      "Use cashews instead of peanuts for a richer version.",
+      "Add ¼ cup grated carrot for colour."
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Curd Rice",
+    "category": "rice",
+    "diet": "veg",
+    "prep": "10 min",
+    "cook": "15 min",
+    "serves": "3",
+    "image": null,
+    "ingredients": [
+      "Raw rice – 1 cup (200 g)",
+      "Water – 3 cups (720 ml)",
+      "Plain yogurt – 1½ cups (360 g)",
+      "Milk – ½ cup (120 ml)",
+      "Mustard seeds – ½ tsp",
+      "Urad dal – 1 tsp",
+      "Green chillies – 2",
+      "Ginger – 1 tsp grated",
+      "Curry leaves – 8",
+      "Coriander leaves – 2 tbsp",
+      "Oil – 1 tbsp",
+      "Salt – 1 tsp"
+    ],
+    "steps": [
+      "Wash the rice thoroughly until the water runs clear.",
+      "Pressure-cook with the water until very soft, about 4 whistles.",
+      "Cool until lukewarm — not cold.",
+      "Mash the rice gently with the back of a ladle.",
+      "Stir in the milk and mix well.",
+      "Let the mixture cool completely, then add the yogurt and salt.",
+      "Heat oil and add mustard seeds, urad dal, ginger, green chillies and curry leaves.",
+      "Pour the tempering over the rice and fold in.",
+      "Garnish with coriander.",
+      "Serve chilled or at room temperature."
+    ],
+    "tips": [
+      "Adding milk before the yogurt stops the curd from splitting.",
+      "Never add yogurt to hot rice — it will separate and turn watery."
+    ],
+    "subs": [
+      "Top with pomegranate seeds for sweetness and crunch.",
+      "Use red rice for a nuttier version."
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Vegetable Biryani",
+    "category": "biryani",
+    "diet": "veg",
+    "prep": "20 min",
+    "cook": "35 min",
+    "serves": "4",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Basmati rice – 2 cups (400 g)",
+      "Carrots – 100 g",
+      "Beans – 100 g",
+      "Potatoes – 150 g",
+      "Green peas – 75 g",
+      "Onions – 2 medium",
+      "Tomatoes – 2 medium",
+      "Curd – ½ cup (120 g)",
+      "Ginger-garlic paste – 1 tbsp",
+      "Biryani masala – 2 tbsp",
+      "Mint leaves – ¼ cup",
+      "Oil or ghee – 4 tbsp",
+      "Salt – 1½ tsp"
+    ],
+    "steps": [
+      "Wash the rice and soak for 20 minutes, then drain.",
+      "Chop all vegetables into small, even pieces.",
+      "Heat 2 tbsp oil in a pan and fry the sliced onions until deep golden; set half aside.",
+      "Add ginger-garlic paste, green chillies and chopped tomatoes to the pan.",
+      "Add the vegetables, curd, biryani masala and salt; cook for 7 minutes.",
+      "In a separate pot, boil the rice in salted water until about 70% cooked, then drain.",
+      "Layer the rice over the vegetable mixture in a heavy-bottomed pot.",
+      "Scatter the reserved fried onions, mint, coriander and remaining ghee on top.",
+      "Cover tightly and cook on the lowest heat for 15–20 minutes.",
+      "Rest for 10 minutes, fluff gently and serve with onion raita."
+    ],
+    "tips": [
+      "A tight lid is essential — seal it with foil or dough if your pot does not close well.",
+      "Parboil the rice only to 70%; it finishes cooking in the steam."
+    ],
+    "subs": [
+      "Use ghee instead of oil for a richer restaurant-style flavour.",
+      "Add a pinch of saffron soaked in 2 tbsp warm milk for colour and aroma."
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Chicken Dum Biryani",
+    "category": "biryani",
+    "diet": "nonveg",
+    "prep": "25 min",
+    "cook": "45 min",
+    "serves": "4",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Chicken – 750 g",
+      "Basmati rice – 2 cups (400 g)",
+      "Onions – 3 medium",
+      "Tomatoes – 2 medium",
+      "Curd – ½ cup",
+      "Ginger-garlic paste – 2 tbsp",
+      "Biryani masala – 2 tbsp",
+      "Chilli powder – 1 tsp",
+      "Turmeric – ½ tsp",
+      "Mint – ½ cup",
+      "Coriander – ½ cup",
+      "Lemon juice – 1 tbsp",
+      "Ghee – 2 tbsp",
+      "Salt – 2 tsp"
+    ],
+    "steps": [
+      "Wash and soak the rice for 20 minutes.",
+      "Marinate the chicken with curd, ginger-garlic paste, biryani masala, chilli powder, turmeric, lemon juice and salt for at least 30 minutes.",
+      "Slice the onions and fry in oil until deep golden; reserve.",
+      "Place the marinated chicken in a heavy-bottomed pot.",
+      "Cook the chicken for 10 minutes with the chopped tomatoes, half the mint and half the coriander.",
+      "Parboil the rice in generously salted water until 70% cooked, then drain.",
+      "Spread the rice evenly over the chicken.",
+      "Top with the fried onions, remaining mint and coriander, and drizzle the ghee.",
+      "Cover tightly and cook on the lowest heat for 25–30 minutes, until the chicken reaches 74°C internally and the rice is tender.",
+      "Rest for 5 minutes, then serve with raita."
+    ],
+    "tips": [
+      "Marinate the chicken for longer if you can — 2 hours gives a noticeably better result.",
+      "Do not stir the biryani while it cooks; use a flat spoon to lift portions instead."
+    ],
+    "subs": [
+      "Use bone-in chicken for a juicier biryani.",
+      "Replace ghee with oil for a lighter version."
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Chicken Curry",
+    "category": "chicken",
+    "diet": "nonveg",
+    "prep": "15 min",
+    "cook": "35 min",
+    "serves": "4",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Chicken – 750 g",
+      "Onion – 2 medium",
+      "Tomato – 2 medium",
+      "Ginger-garlic paste – 2 tbsp",
+      "Chilli powder – 1½ tsp",
+      "Turmeric – ½ tsp",
+      "Coriander powder – 2 tsp",
+      "Garam masala – 1 tsp",
+      "Cumin seeds – 1 tsp",
+      "Oil – 4 tbsp",
+      "Salt – 1½ tsp",
+      "Water – 2 cups"
+    ],
+    "steps": [
+      "Wash the chicken and drain off excess water.",
+      "Heat oil in a heavy pan and add cumin seeds.",
+      "Add the chopped onions and fry until golden brown.",
+      "Add ginger-garlic paste and cook for 1 minute.",
+      "Add chopped tomatoes and cook until they soften completely.",
+      "Stir in chilli powder, turmeric and coriander powder.",
+      "Add the chicken and mix thoroughly so every piece is coated.",
+      "Cook for 8 minutes, stirring occasionally.",
+      "Add the water, cover and simmer for 20–25 minutes until the chicken is thoroughly cooked.",
+      "Sprinkle garam masala and serve with rice or roti."
+    ],
+    "tips": [
+      "Brown the onions properly — that is where most of the flavour comes from.",
+      "Use a food thermometer to confirm the thickest part of the chicken reaches 74°C."
+    ],
+    "subs": [
+      "Add ½ cup coconut milk at the end for a creamier curry.",
+      "Use chicken thigh instead of breast for a juicier result."
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Butter Chicken",
+    "category": "chicken",
+    "diet": "nonveg",
+    "prep": "25 min",
+    "cook": "30 min",
+    "serves": "4",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Boneless chicken – 500 g",
+      "Thick curd – ½ cup",
+      "Ginger-garlic paste – 1 tbsp",
+      "Chilli powder – 1 tsp",
+      "Garam masala – 1 tsp",
+      "Lemon juice – 1 tbsp",
+      "Tomatoes – 4 medium",
+      "Cashews – 15",
+      "Butter – 4 tbsp",
+      "Cream – ¼ cup",
+      "Kasuri methi – 1 tsp",
+      "Salt – 1½ tsp"
+    ],
+    "steps": [
+      "Marinate the chicken in curd, ginger-garlic paste, chilli powder, garam masala, lemon juice and salt for 30 minutes.",
+      "Grill or pan-cook the chicken in batches until fully cooked; set aside.",
+      "Boil the tomatoes and cashews with ½ cup water until soft.",
+      "Cool and blend into a smooth purée.",
+      "Heat butter in a wide pan.",
+      "Add the tomato-cashew purée and simmer for 8 minutes until it thickens.",
+      "Add ½ cup water and salt, and stir in crushed kasuri methi.",
+      "Add the cooked chicken and simmer for 5 minutes.",
+      "Turn off the heat and stir in the cream.",
+      "Serve with naan or steamed rice."
+    ],
+    "tips": [
+      "Char the chicken slightly on a grill for the smoky flavour butter chicken is known for.",
+      "Add cream off the heat so it does not split."
+    ],
+    "subs": [
+      "Use 2 tbsp tomato paste plus 3 fresh tomatoes for a deeper colour.",
+      "Replace cream with 3 tbsp thick yogurt whisked smooth."
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Chicken 65",
+    "category": "chicken",
+    "diet": "nonveg",
+    "prep": "20 min",
+    "cook": "20 min",
+    "serves": "4",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Boneless chicken – 500 g",
+      "Curd – 2 tbsp",
+      "Ginger-garlic paste – 1 tbsp",
+      "Chilli powder – 1½ tsp",
+      "Cornflour – 3 tbsp",
+      "Rice flour – 2 tbsp",
+      "Lemon juice – 1 tbsp",
+      "Curry leaves – 15",
+      "Green chillies – 3",
+      "Salt – 1 tsp",
+      "Oil – for frying"
+    ],
+    "steps": [
+      "Cut the chicken into small, even pieces.",
+      "Mix curd, ginger-garlic paste, chilli powder and salt in a bowl.",
+      "Add the chicken and lemon juice and toss to coat.",
+      "Marinate for 20 minutes.",
+      "Sprinkle the cornflour and rice flour over the chicken and mix until each piece is coated.",
+      "Heat oil in a deep pan over medium heat.",
+      "Fry the chicken in small batches until golden and completely cooked.",
+      "In a separate pan, heat 1 tbsp oil and add curry leaves and slit green chillies.",
+      "Toss the fried chicken through the curry leaf oil for 30 seconds.",
+      "Serve immediately with lemon wedges."
+    ],
+    "tips": [
+      "Fry in batches — overcrowding drops the oil temperature and makes the coating soggy.",
+      "Rice flour is what gives chicken 65 its characteristic crunch."
+    ],
+    "subs": [
+      "Use paneer cubes instead of chicken for a vegetarian version.",
+      "Add 1 tsp Kashmiri chilli powder for a deeper red colour."
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Chicken Chettinad Pepper Roast",
+    "category": "chicken",
+    "diet": "nonveg",
+    "prep": "20 min",
+    "cook": "30 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Chicken – 750 g",
+      "Onion – 2 medium",
+      "Tomato – 1 medium",
+      "Ginger-garlic paste – 1 tbsp",
+      "Black pepper – 2 tsp",
+      "Fennel seeds – 1 tsp",
+      "Coriander seeds – 1 tbsp",
+      "Dried red chillies – 3",
+      "Curry leaves – 12",
+      "Oil – 3 tbsp",
+      "Salt – 1½ tsp"
+    ],
+    "steps": [
+      "Dry-roast the pepper, fennel, coriander seeds and red chillies in a pan until fragrant.",
+      "Cool completely, then grind to a coarse powder.",
+      "Heat oil in a heavy pan and add curry leaves.",
+      "Add sliced onion and fry until golden.",
+      "Add ginger-garlic paste and chopped tomato and cook until soft.",
+      "Add the chicken and salt and mix well.",
+      "Cover and cook for 15 minutes until the chicken is nearly done.",
+      "Add the ground spice powder and stir to coat.",
+      "Cook uncovered, stirring, until the masala clings to the chicken and the moisture evaporates.",
+      "Serve hot with rice or parotta."
+    ],
+    "tips": [
+      "Roast the spices on low heat — burnt pepper turns bitter.",
+      "Grind coarsely so you get texture rather than a fine powder."
+    ],
+    "subs": [
+      "Use 1 tsp black pepper for a milder version.",
+      "Add ½ cup thick coconut milk at the end for a Chettinad-style gravy."
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Chicken Tikka Masala",
+    "category": "chicken",
+    "diet": "nonveg",
+    "prep": "30 min",
+    "cook": "30 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Boneless chicken – 600 g",
+      "Curd – ½ cup",
+      "Ginger-garlic paste – 1 tbsp",
+      "Chilli powder – 1 tsp",
+      "Garam masala – 1 tsp",
+      "Lemon juice – 1 tbsp",
+      "Onion – 2 medium",
+      "Tomato purée – 1½ cups",
+      "Cream – ¼ cup",
+      "Butter – 2 tbsp",
+      "Salt – 1½ tsp"
+    ],
+    "steps": [
+      "Cut the chicken into bite-sized pieces.",
+      "Mix curd, ginger-garlic paste, chilli powder, garam masala, lemon juice and salt.",
+      "Coat the chicken in the marinade and rest for 30 minutes.",
+      "Grill or pan-cook the chicken until browned and cooked through.",
+      "Heat butter in a separate pan.",
+      "Add chopped onion and sauté until golden.",
+      "Add the tomato purée and cook until thick, about 8 minutes.",
+      "Add the cooked chicken and simmer for 5 minutes.",
+      "Stir in the cream and adjust the seasoning.",
+      "Serve with naan or rice."
+    ],
+    "tips": [
+      "Thread the chicken onto skewers for grilling so it chars evenly.",
+      "Use a heavy pan for the sauce so it does not catch."
+    ],
+    "subs": [
+      "Use tomato passata instead of purée for a smoother sauce.",
+      "Add 1 tsp honey if the tomatoes are very acidic."
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Mutton Curry",
+    "category": "mutton",
+    "diet": "nonveg",
+    "prep": "20 min",
+    "cook": "60 min",
+    "serves": "4",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Mutton – 750 g",
+      "Onion – 3 medium",
+      "Tomatoes – 2 medium",
+      "Ginger-garlic paste – 2 tbsp",
+      "Chilli powder – 1½ tsp",
+      "Turmeric – ½ tsp",
+      "Coriander powder – 2 tsp",
+      "Garam masala – 1 tsp",
+      "Oil – 4 tbsp",
+      "Salt – 1½ tsp",
+      "Water – 2½ cups"
+    ],
+    "steps": [
+      "Wash the mutton and drain well.",
+      "Heat oil in a pressure cooker and add the sliced onions.",
+      "Fry until deep golden brown.",
+      "Add ginger-garlic paste and cook for 1 minute.",
+      "Add the tomatoes and cook until soft.",
+      "Stir in all the powdered spices and salt.",
+      "Add the mutton and fry for 8 minutes, stirring to coat.",
+      "Add the water and close the cooker.",
+      "Pressure-cook for 5–8 whistles, depending on the cut and cooker, until the mutton is tender.",
+      "Check the meat is fully cooked, adjust the gravy and serve with rice or roti."
+    ],
+    "tips": [
+      "Browning the onions and mutton properly is what builds the depth of flavour.",
+      "Rest the curry for 20 minutes off the heat before serving — it thickens and tastes better."
+    ],
+    "subs": [
+      "Use lamb shoulder for a faster-cooking, milder curry.",
+      "Add 2 tbsp yogurt at the end for a creamier gravy."
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Mutton Keema Matar",
+    "category": "mutton",
+    "diet": "nonveg",
+    "prep": "15 min",
+    "cook": "35 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Mutton mince – 500 g",
+      "Green peas – ½ cup",
+      "Onion – 2 medium",
+      "Tomato – 2 medium",
+      "Ginger-garlic paste – 1 tbsp",
+      "Chilli powder – 1 tsp",
+      "Turmeric – ¼ tsp",
+      "Coriander powder – 2 tsp",
+      "Garam masala – ½ tsp",
+      "Cumin seeds – 1 tsp",
+      "Oil – 3 tbsp",
+      "Salt – 1½ tsp"
+    ],
+    "steps": [
+      "Heat oil in a pan and add cumin seeds.",
+      "Add the chopped onions and fry until golden.",
+      "Add ginger-garlic paste and cook for 1 minute.",
+      "Add the tomatoes and powdered spices; cook until the tomatoes soften.",
+      "Add the mutton mince and break up any lumps with a spoon.",
+      "Cook for 10 minutes, stirring frequently.",
+      "Add the peas, salt and ½ cup water.",
+      "Cover and cook until the mince is tender, adding water as needed.",
+      "Stir in the garam masala.",
+      "Serve with roti, pav or rice."
+    ],
+    "tips": [
+      "Break up the mince thoroughly as it cooks so it browns rather than steams.",
+      "If the mince releases a lot of water, cook uncovered until it evaporates."
+    ],
+    "subs": [
+      "Use chicken mince for a lighter, faster version.",
+      "Add 1 tbsp tomato paste for a richer colour."
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Kerala Fish Curry",
+    "category": "fish",
+    "diet": "nonveg",
+    "prep": "15 min",
+    "cook": "25 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Firm fish pieces – 500 g",
+      "Shallots – 10",
+      "Tomato – 1 medium",
+      "Ginger – 1 inch piece",
+      "Garlic – 5 cloves",
+      "Chilli powder – 2 tsp",
+      "Coriander powder – 1 tsp",
+      "Turmeric – ¼ tsp",
+      "Tamarind pulp – 2 tbsp",
+      "Curry leaves – 12",
+      "Coconut oil – 2 tbsp",
+      "Salt – 1 tsp",
+      "Water – 2 cups"
+    ],
+    "steps": [
+      "Wash the fish gently and drain.",
+      "Heat coconut oil in a clay pot or deep pan.",
+      "Add curry leaves, sliced shallots, ginger and garlic.",
+      "Fry until fragrant and the shallots turn golden.",
+      "Add the tomato and cook until soft.",
+      "Stir in the chilli, coriander and turmeric powders.",
+      "Add the tamarind pulp, water and salt and bring to a gentle boil.",
+      "Slide in the fish pieces carefully.",
+      "Simmer until the fish is fully cooked, about 8–10 minutes, without stirring vigorously.",
+      "Rest for 10 minutes before serving with rice."
+    ],
+    "tips": [
+      "Swirl the pot rather than stirring so the fish does not break.",
+      "The curry tastes even better the next day as the flavours deepen."
+    ],
+    "subs": [
+      "Use kokum instead of tamarind for an authentic Kerala sourness.",
+      "Any firm white fish such as kingfish, seer or tilapia works well."
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Prawn Masala",
+    "category": "seafood",
+    "diet": "nonveg",
+    "prep": "15 min",
+    "cook": "20 min",
+    "serves": "3",
+    "image": null,
+    "ingredients": [
+      "Cleaned prawns – 500 g",
+      "Onion – 2 medium",
+      "Tomato – 1 medium",
+      "Ginger-garlic paste – 1 tbsp",
+      "Chilli powder – 1 tsp",
+      "Turmeric – ¼ tsp",
+      "Coriander powder – 1 tsp",
+      "Garam masala – ½ tsp",
+      "Curry leaves – 8",
+      "Oil – 3 tbsp",
+      "Salt – 1 tsp"
+    ],
+    "steps": [
+      "Clean and wash the prawns, then pat dry.",
+      "Heat oil in a pan and add curry leaves.",
+      "Add the chopped onions and fry until golden.",
+      "Add ginger-garlic paste and cook for 1 minute.",
+      "Add the tomato and powdered spices and cook until thick.",
+      "Add the prawns and salt and mix well.",
+      "Cook for 5–8 minutes until the prawns turn opaque and curl.",
+      "Stir gently to avoid breaking them.",
+      "Sprinkle garam masala and toss.",
+      "Serve with rice or chapati."
+    ],
+    "tips": [
+      "Prawns cook very fast — overcooking makes them rubbery.",
+      "Do not add water; prawns release enough liquid on their own."
+    ],
+    "subs": [
+      "Add ¼ cup coconut milk for a creamier gravy.",
+      "Use 1 tsp Kashmiri chilli powder for colour without heat."
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Egg Curry",
+    "category": "egg",
+    "diet": "nonveg",
+    "prep": "10 min",
+    "cook": "25 min",
+    "serves": "3",
+    "image": null,
+    "ingredients": [
+      "Eggs – 4",
+      "Onion – 2 medium",
+      "Tomatoes – 2 medium",
+      "Ginger-garlic paste – 1 tbsp",
+      "Chilli powder – 1 tsp",
+      "Turmeric – ¼ tsp",
+      "Coriander powder – 1 tsp",
+      "Garam masala – ½ tsp",
+      "Oil – 3 tbsp",
+      "Salt – 1 tsp",
+      "Water – 1½ cups"
+    ],
+    "steps": [
+      "Boil the eggs for 10–12 minutes, then cool and peel.",
+      "Make a few shallow slits in each egg so the masala penetrates.",
+      "Heat oil in a pan and fry the chopped onions until golden.",
+      "Add ginger-garlic paste and cook for 1 minute.",
+      "Add the tomatoes and powdered spices.",
+      "Cook until the oil begins to separate from the masala.",
+      "Add the water and salt and simmer for 5 minutes.",
+      "Add the eggs and simmer for another 5 minutes.",
+      "Sprinkle garam masala.",
+      "Serve with rice or chapati."
+    ],
+    "tips": [
+      "The slits are what let the eggs absorb the gravy — do not skip them.",
+      "Halve the eggs instead of leaving them whole for more surface area."
+    ],
+    "subs": [
+      "Add ½ cup coconut milk for a South Indian-style egg curry.",
+      "Use 6 eggs for a heartier version."
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Egg Bhurji",
+    "category": "egg",
+    "diet": "nonveg",
+    "prep": "5 min",
+    "cook": "10 min",
+    "serves": "2",
+    "image": null,
+    "ingredients": [
+      "Eggs – 4",
+      "Onion – 1 medium",
+      "Tomato – 1 medium",
+      "Green chilli – 1",
+      "Ginger – ½ tsp grated",
+      "Turmeric – ¼ tsp",
+      "Chilli powder – ¼ tsp",
+      "Coriander leaves – 2 tbsp",
+      "Oil – 1 tbsp",
+      "Salt – ½ tsp"
+    ],
+    "steps": [
+      "Crack the eggs into a bowl.",
+      "Add salt and whisk until well combined.",
+      "Heat oil in a pan and add the chopped onion and green chilli.",
+      "Add the grated ginger and sauté for 1 minute.",
+      "Add the tomato and turmeric and cook until the tomato softens.",
+      "Pour in the beaten eggs.",
+      "Stir gently and continuously over low heat.",
+      "Remove from the heat when the eggs are just set but still soft.",
+      "Garnish with coriander.",
+      "Serve with pav, roti or toast."
+    ],
+    "tips": [
+      "Low heat and gentle stirring are the secret to soft bhurji.",
+      "Take the pan off the heat a few seconds before the eggs look done — they keep cooking."
+    ],
+    "subs": [
+      "Add ½ cup grated paneer for a richer version.",
+      "Add a pinch of garam mas
