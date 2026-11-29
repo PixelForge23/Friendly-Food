@@ -1315,4 +1315,697 @@
     ],
     "subs": [
       "Add ½ cup grated paneer for a richer version.",
-      "Add a pinch of garam mas
+      "Add a pinch of garam masala for extra warmth."
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Veg Hakka Noodles",
+    "category": "chinese",
+    "diet": "veg",
+    "prep": "15 min",
+    "cook": "10 min",
+    "serves": "3",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Hakka noodles – 200 g",
+      "Cabbage – 1 cup shredded",
+      "Carrot – ½ cup julienned",
+      "Capsicum – ½ cup sliced",
+      "Spring onion – ½ cup chopped",
+      "Garlic – 1 tbsp chopped",
+      "Soy sauce – 1 tbsp",
+      "Vinegar – 1 tbsp",
+      "Chilli sauce – 1 tbsp",
+      "Black pepper – ½ tsp",
+      "Oil – 3 tbsp",
+      "Salt – to taste"
+    ],
+    "steps": [
+      "Boil the noodles according to the packet instructions until just tender.",
+      "Drain and rinse under cold water, then toss with 1 tsp oil to stop them sticking.",
+      "Heat the remaining oil in a wok over the highest heat.",
+      "Add the garlic and stir-fry for 20 seconds.",
+      "Add the carrot, cabbage and capsicum and stir-fry for 2–3 minutes — they should stay crunchy.",
+      "Add the soy sauce, vinegar and chilli sauce.",
+      "Add the noodles, pepper and salt.",
+      "Toss continuously for 2 minutes so everything is coated and heated through.",
+      "Add most of the spring onion and toss once more.",
+      "Serve immediately, garnished with the remaining spring onion."
+    ],
+    "tips": [
+      "Everything must be prepped before the wok goes on — this dish cooks in minutes.",
+      "Do not overcook the noodles at the boiling stage; they finish in the wok."
+    ],
+    "subs": [
+      "Use rice noodles for a gluten-free version.",
+      "Add 1 tsp sesame oil at the end for aroma."
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Veg Manchurian",
+    "category": "indo-chinese",
+    "diet": "veg",
+    "prep": "20 min",
+    "cook": "20 min",
+    "serves": "4",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Grated cabbage – 1 cup",
+      "Grated carrot – ½ cup",
+      "Cornflour – 4 tbsp",
+      "Maida – 2 tbsp",
+      "Black pepper – ½ tsp",
+      "Salt – ½ tsp",
+      "Oil – for frying",
+      "Garlic – 1 tbsp",
+      "Ginger – 1 tsp",
+      "Soy sauce – 2 tbsp",
+      "Tomato ketchup – 2 tbsp",
+      "Chilli sauce – 1 tbsp",
+      "Vinegar – 1 tbsp",
+      "Water – ¾ cup",
+      "Spring onions – ¼ cup"
+    ],
+    "steps": [
+      "Mix the cabbage, carrot, cornflour, maida, pepper and salt.",
+      "Squeeze out excess moisture and shape into small firm balls.",
+      "Heat oil and fry the balls in batches until golden and cooked through.",
+      "Drain on paper and set aside.",
+      "Heat 1 tbsp oil in a wok and add the garlic and ginger.",
+      "Add the soy sauce, ketchup, chilli sauce and vinegar.",
+      "Mix the remaining cornflour with the water and pour into the wok.",
+      "Simmer, stirring, until the sauce thickens and turns glossy.",
+      "Add the fried balls and toss gently to coat.",
+      "Garnish with spring onions and serve immediately."
+    ],
+    "tips": [
+      "Squeeze the vegetables hard — watery mixture makes the balls break up in the oil.",
+      "Add the balls to the sauce only at the moment of serving so they stay crisp."
+    ],
+    "subs": [
+      "Add the balls to the sauce with extra water for a gravy version.",
+      "Use breadcrumbs instead of maida for a crunchier coating."
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Chilli Paneer",
+    "category": "indo-chinese",
+    "diet": "veg",
+    "prep": "15 min",
+    "cook": "15 min",
+    "serves": "3",
+    "image": null,
+    "ingredients": [
+      "Paneer – 250 g",
+      "Cornflour – 3 tbsp",
+      "Maida – 2 tbsp",
+      "Onion – 1 medium",
+      "Capsicum – 1 medium",
+      "Garlic – 1 tbsp chopped",
+      "Soy sauce – 1 tbsp",
+      "Chilli sauce – 2 tbsp",
+      "Tomato ketchup – 1 tbsp",
+      "Vinegar – 1 tsp",
+      "Black pepper – ½ tsp",
+      "Oil – 3 tbsp",
+      "Salt – to taste"
+    ],
+    "steps": [
+      "Cut the paneer into 2 cm cubes.",
+      "Coat the paneer with the cornflour, maida, pepper and a splash of water.",
+      "Shallow-fry the paneer until golden on all sides; drain and set aside.",
+      "Heat oil in a wok and add the garlic.",
+      "Add the onion and stir-fry for 1 minute.",
+      "Add the capsicum and cook for 2 minutes so it stays crunchy.",
+      "Add the soy sauce, chilli sauce, ketchup and vinegar.",
+      "Add the fried paneer and toss to coat.",
+      "Adjust the salt.",
+      "Garnish with spring onions and serve hot."
+    ],
+    "tips": [
+      "Fry the paneer just before tossing so it does not go soft.",
+      "Keep the heat high throughout — this is a stir-fry, not a stew."
+    ],
+    "subs": [
+      "Use tofu for a vegan version.",
+      "Add 1 tsp sugar to balance the sauces."
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Sweet Corn Soup",
+    "category": "chinese",
+    "diet": "veg",
+    "prep": "10 min",
+    "cook": "15 min",
+    "serves": "3",
+    "image": null,
+    "ingredients": [
+      "Sweet corn kernels – 1 cup",
+      "Carrot – ¼ cup finely diced",
+      "Beans – ¼ cup finely diced",
+      "Vegetable stock – 4 cups",
+      "Cornflour – 2 tbsp",
+      "Water – ¼ cup",
+      "Black pepper – ½ tsp",
+      "Salt – 1 tsp",
+      "Spring onions – 2 tbsp",
+      "Butter – 1 tbsp"
+    ],
+    "steps": [
+      "Blend half the corn with a little stock into a coarse purée.",
+      "Heat butter in a saucepan.",
+      "Add the chopped carrot and beans and cook for 3 minutes.",
+      "Add the whole corn and the blended corn.",
+      "Pour in the stock and bring to a boil.",
+      "Mix the cornflour with the water to make a smooth slurry.",
+      "Pour the slurry into the soup slowly, stirring constantly.",
+      "Simmer until the soup thickens slightly, about 3 minutes.",
+      "Add the pepper and salt.",
+      "Serve hot, garnished with spring onions."
+    ],
+    "tips": [
+      "Add the slurry off the boil to avoid lumps.",
+      "Keep stirring in one direction for a smooth texture."
+    ],
+    "subs": [
+      "Use chicken stock and add shredded cooked chicken for a non-veg version.",
+      "Add a beaten egg in a thin stream for egg drop soup."
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Vegetable Momos",
+    "category": "snacks",
+    "diet": "veg",
+    "prep": "30 min",
+    "cook": "15 min",
+    "serves": "20 momos",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Maida – 2 cups",
+      "Cabbage – 1 cup finely shredded",
+      "Carrot – ½ cup grated",
+      "Spring onion – ½ cup chopped",
+      "Garlic – 3 cloves",
+      "Ginger – 1 tsp",
+      "Soy sauce – 1 tbsp",
+      "Black pepper – ½ tsp",
+      "Salt – ¾ tsp",
+      "Oil – 1 tbsp",
+      "Water – as needed"
+    ],
+    "steps": [
+      "Mix the maida with ½ tsp salt and enough water to make a firm dough.",
+      "Cover and rest the dough for 20 minutes.",
+      "Heat oil in a pan and add the garlic and ginger.",
+      "Add the cabbage, carrot and spring onion and stir-fry for 3 minutes.",
+      "Add the soy sauce, pepper and remaining salt.",
+      "Cool the filling completely.",
+      "Roll small portions of dough into thin circles.",
+      "Place a spoonful of filling in the centre and pleat the edges to seal.",
+      "Arrange the momos in a greased steamer without touching.",
+      "Steam for 10–12 minutes until the wrappers turn translucent and cooked."
+    ],
+    "tips": [
+      "Roll the wrappers thin but not so thin that they tear.",
+      "Cool the filling before filling the wrappers or the dough goes sticky."
+    ],
+    "subs": [
+      "Add ½ cup grated paneer to the filling for a richer momo.",
+      "Pan-fry the steamed momos for a crisp bottom."
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Pani Puri",
+    "category": "street-food",
+    "diet": "veg",
+    "prep": "25 min",
+    "cook": "15 min",
+    "serves": "20 puris",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Ready-made puris – 20",
+      "Potatoes – 2 medium",
+      "Cooked chickpeas – ½ cup",
+      "Onion – 1 small",
+      "Mint leaves – 1 cup",
+      "Coriander leaves – ½ cup",
+      "Green chillies – 2",
+      "Tamarind pulp – 2 tbsp",
+      "Roasted cumin powder – 1 tsp",
+      "Chaat masala – 1 tsp",
+      "Black salt – ½ tsp",
+      "Water – 4 cups"
+    ],
+    "steps": [
+      "Boil the potatoes until soft, then peel and mash them.",
+      "Mix the mashed potato with the cooked chickpeas and finely chopped onion.",
+      "Blend the mint, coriander and green chillies with ½ cup water.",
+      "Strain the green mixture into a jug.",
+      "Add the tamarind pulp, cumin powder, chaat masala, black salt and remaining water.",
+      "Stir well and refrigerate the pani for 20 minutes.",
+      "Make a small hole in the top of each puri.",
+      "Fill each puri with a spoonful of the potato mixture.",
+      "Pour or dip the chilled pani into each puri.",
+      "Serve immediately, one at a time."
+    ],
+    "tips": [
+      "Assemble at the table — puris soften within minutes of filling.",
+      "Taste the pani and adjust the black salt and tamarind before serving."
+    ],
+    "subs": [
+      "Add 2 tbsp boondi to the pani for texture.",
+      "Use sweet tamarind chutney as an alternative to the spicy pani."
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Vegetable Samosa",
+    "category": "snacks",
+    "diet": "veg",
+    "prep": "30 min",
+    "cook": "25 min",
+    "serves": "8 samosas",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Maida – 2 cups (250 g)",
+      "Oil – 4 tbsp for the dough",
+      "Carom seeds – ½ tsp",
+      "Salt – ½ tsp",
+      "Water – about ½ cup",
+      "Potatoes – 3 medium",
+      "Green peas – ½ cup",
+      "Cumin seeds – ½ tsp",
+      "Chilli powder – ½ tsp",
+      "Garam masala – ½ tsp",
+      "Coriander powder – ½ tsp",
+      "Oil – 1 tbsp for the filling"
+    ],
+    "steps": [
+      "Mix the maida, 4 tbsp oil, carom seeds and ½ tsp salt until it resembles breadcrumbs.",
+      "Add water gradually and knead into a firm dough. Cover and rest for 20 minutes.",
+      "Boil and mash the potatoes.",
+      "Heat 1 tbsp oil and add cumin seeds.",
+      "Add the peas, mashed potatoes, chilli powder, garam masala and coriander powder.",
+      "Cook for 3 minutes, then cool completely.",
+      "Divide the dough into balls and roll each into an oval.",
+      "Cut each oval in half and shape each half into a cone.",
+      "Fill with the potato mixture and seal the edges with a little water.",
+      "Fry on low-medium heat until golden and crisp, then drain."
+    ],
+    "tips": [
+      "Fry on low heat — high heat browns the outside while the pastry stays raw inside.",
+      "Resting the dough makes it easier to roll without tearing."
+    ],
+    "subs": [
+      "Use samosa pastry sheets to save time.",
+      "Add 2 tbsp raisins to the filling for a sweeter note."
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Pav Bhaji",
+    "category": "street-food",
+    "diet": "veg",
+    "prep": "15 min",
+    "cook": "25 min",
+    "serves": "4",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Potatoes – 3 medium",
+      "Cauliflower – 1 cup",
+      "Green peas – ½ cup",
+      "Capsicum – 1",
+      "Tomatoes – 3 medium",
+      "Onion – 2 medium",
+      "Ginger-garlic paste – 1 tbsp",
+      "Pav bhaji masala – 2 tbsp",
+      "Chilli powder – ½ tsp",
+      "Butter – 4 tbsp",
+      "Pav buns – 8",
+      "Salt – 1½ tsp",
+      "Lemon – 1"
+    ],
+    "steps": [
+      "Boil the potatoes, cauliflower and peas until tender.",
+      "Mash the vegetables coarsely.",
+      "Heat 2 tbsp butter in a large pan.",
+      "Add the chopped onion and ginger-garlic paste and cook until soft.",
+      "Add the diced capsicum and chopped tomatoes.",
+      "Stir in the pav bhaji masala, chilli powder and salt.",
+      "Add the mashed vegetables and a little water.",
+      "Mash and simmer for 10 minutes until the bhaji is thick and glossy.",
+      "Toast the pav buns in the remaining butter until golden.",
+      "Serve the bhaji with the pav, lemon wedges and chopped onion."
+    ],
+    "tips": [
+      "Mash with a potato masher rather than a blender — texture matters here.",
+      "Keep the bhaji slightly loose; it thickens as it stands."
+    ],
+    "subs": [
+      "Add ½ cup boiled beetroot for the classic red street-stall colour.",
+      "Use ghee instead of butter for a richer flavour."
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Gulab Jamun",
+    "category": "indian-sweets",
+    "diet": "veg",
+    "prep": "20 min",
+    "cook": "25 min",
+    "serves": "15 pieces",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Khoya – 200 g",
+      "Maida – 3 tbsp",
+      "Baking soda – a small pinch",
+      "Milk – 2 tbsp approximately",
+      "Sugar – 2 cups",
+      "Water – 2 cups",
+      "Cardamom – 3 pods",
+      "Rose water – 1 tsp",
+      "Oil or ghee – for frying"
+    ],
+    "steps": [
+      "Add the sugar and water to a saucepan and heat until the sugar dissolves.",
+      "Add the cardamom and simmer for 5 minutes.",
+      "Turn off the heat and stir in the rose water. Keep the syrup warm.",
+      "Crumble the khoya into a bowl and add the maida and baking soda.",
+      "Add the milk a little at a time and bring the mixture together into a soft dough.",
+      "Divide into small portions and roll into smooth balls with no cracks.",
+      "Heat the oil over low-medium heat.",
+      "Fry the balls slowly, turning gently, until evenly golden brown.",
+      "Transfer the warm jamuns into the warm syrup.",
+      "Rest for at least 1 hour so they soak through before serving."
+    ],
+    "tips": [
+      "The syrup should be warm, not boiling, when the jamuns go in — boiling syrup breaks them.",
+      "Roll the balls smooth; any crack will split open during frying."
+    ],
+    "subs": [
+      "Use milk powder instead of khoya — 1 cup milk powder, ¼ cup maida, 2 tbsp ghee, milk to bind.",
+      "Add a pinch of saffron to the syrup."
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Carrot Halwa",
+    "category": "indian-sweets",
+    "diet": "veg",
+    "prep": "15 min",
+    "cook": "40 min",
+    "serves": "4",
+    "image": null,
+    "ingredients": [
+      "Carrots – 500 g",
+      "Full-fat milk – 500 ml",
+      "Sugar – ½ cup (100 g)",
+      "Ghee – 4 tbsp",
+      "Cardamom powder – ½ tsp",
+      "Cashews – 10",
+      "Almonds – 10",
+      "Raisins – 1 tbsp"
+    ],
+    "steps": [
+      "Wash, peel and grate the carrots.",
+      "Heat 2 tbsp ghee in a heavy pan.",
+      "Add the grated carrots and sauté for 5 minutes until the raw smell goes.",
+      "Pour in the milk.",
+      "Cook on medium-low heat, stirring frequently, until most of the milk evaporates.",
+      "Add the sugar and stir until it dissolves.",
+      "Continue cooking until the mixture thickens and leaves the sides of the pan.",
+      "Add the remaining ghee and the cardamom powder.",
+      "Fry the cashews and raisins separately in a little ghee and stir them in.",
+      "Serve warm."
+    ],
+    "tips": [
+      "Grate the carrots finely so they cook down evenly.",
+      "Do not add the sugar until the milk has reduced, or the halwa will stay wet."
+    ],
+    "subs": [
+      "Use condensed milk instead of milk and sugar for a faster version.",
+      "Add 2 tbsp khoya at the end for extra richness."
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Cold Coffee",
+    "category": "drinks",
+    "diet": "veg",
+    "prep": "10 min",
+    "cook": "None",
+    "serves": "2 glasses",
+    "image": null,
+    "ingredients": [
+      "Chilled milk – 2 cups (480 ml)",
+      "Instant coffee – 2 tsp",
+      "Sugar – 3 tbsp",
+      "Warm water – 2 tbsp",
+      "Vanilla ice cream – 2 scoops",
+      "Ice cubes – 6",
+      "Chocolate syrup – 2 tbsp"
+    ],
+    "steps": [
+      "Dissolve the instant coffee in the warm water and let it cool slightly.",
+      "Pour the chilled milk into a blender.",
+      "Add the coffee mixture and sugar.",
+      "Add the ice cubes.",
+      "Add one scoop of ice cream.",
+      "Blend on high until frothy and well combined.",
+      "Drizzle chocolate syrup around the inside of two tall glasses.",
+      "Pour the coffee mixture into the glasses.",
+      "Top with the remaining ice cream.",
+      "Serve immediately with a straw."
+    ],
+    "tips": [
+      "Use very cold milk for a thicker, frothier drink.",
+      "Freeze leftover coffee in an ice cube tray and use those instead of plain ice."
+    ],
+    "subs": [
+      "Use cold brew concentrate instead of instant coffee.",
+      "Swap dairy milk for oat milk."
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Fresh Lime Soda",
+    "category": "drinks",
+    "diet": "veg",
+    "prep": "5 min",
+    "cook": "None",
+    "serves": "2 glasses",
+    "image": null,
+    "ingredients": [
+      "Fresh lemon juice – 4 tbsp",
+      "Chilled soda water – 2 cups",
+      "Sugar – 2 tbsp",
+      "Black salt – ¼ tsp",
+      "Regular salt – a pinch",
+      "Ice cubes – 1 cup",
+      "Mint leaves – 6"
+    ],
+    "steps": [
+      "Pour the lemon juice into a jug.",
+      "Add the sugar.",
+      "Add the black salt and a pinch of regular salt.",
+      "Stir until the sugar dissolves completely.",
+      "Fill two glasses with ice cubes.",
+      "Divide the lemon mixture between the glasses.",
+      "Pour the chilled soda water slowly down the side of each glass.",
+      "Stir gently once.",
+      "Add the mint leaves, pressing them lightly.",
+      "Serve immediately."
+    ],
+    "tips": [
+      "Pour the soda slowly to keep the fizz.",
+      "Taste before adding soda — the sweetness should be slightly stronger than you want the final drink."
+    ],
+    "subs": [
+      "Use sparkling water and a little more sugar for a lighter version.",
+      "Add a pinch of roasted cumin powder for a chaat-style finish."
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Garlic Naan",
+    "category": "breads",
+    "diet": "veg",
+    "prep": "20 min + 1 hr resting",
+    "cook": "15 min",
+    "serves": "6 naan",
+    "image": null,
+    "ingredients": [
+      "Maida – 3 cups",
+      "Curd – ½ cup",
+      "Baking powder – 1 tsp",
+      "Baking soda – ¼ tsp",
+      "Sugar – 1 tsp",
+      "Salt – 1 tsp",
+      "Oil – 2 tbsp",
+      "Water – approximately ½ cup",
+      "Garlic – 6 cloves",
+      "Coriander leaves – ¼ cup",
+      "Butter – 3 tbsp"
+    ],
+    "steps": [
+      "Mix the flour, baking powder, baking soda, sugar and salt.",
+      "Add the curd and oil and rub into the flour.",
+      "Add water gradually and knead into a soft, smooth dough.",
+      "Cover and rest for 1 hour.",
+      "Divide the dough into six equal portions.",
+      "Finely chop the garlic and coriander and mix together.",
+      "Roll each portion into an oval about 5 mm thick.",
+      "Press the garlic and coriander mixture onto one side.",
+      "Cook on a very hot tawa until bubbles form, then flip and cook the other side.",
+      "Brush generously with melted butter and serve hot."
+    ],
+    "tips": [
+      "The tawa must be smoking hot — that is what creates the characteristic bubbles.",
+      "For a tandoor-style char, hold the naan directly over a gas flame for a few seconds."
+    ],
+    "subs": [
+      "Use whole-wheat flour for a healthier naan.",
+      "Add 1 tsp kalonji seeds to the dough."
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Aloo Paratha",
+    "category": "breads",
+    "diet": "veg",
+    "prep": "20 min",
+    "cook": "20 min",
+    "serves": "4 parathas",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Whole-wheat flour – 2 cups",
+      "Potatoes – 3 medium",
+      "Green chilli – 2",
+      "Coriander leaves – 2 tbsp",
+      "Cumin powder – ½ tsp",
+      "Chilli powder – ½ tsp",
+      "Amchur powder – ½ tsp",
+      "Salt – 1 tsp",
+      "Water – ¾ cup approximately",
+      "Ghee – 4 tbsp"
+    ],
+    "steps": [
+      "Mix the flour, ½ tsp salt and water into a soft dough.",
+      "Cover and rest for 15 minutes.",
+      "Boil and mash the potatoes.",
+      "Mix the potatoes with the chopped chilli, coriander, cumin, chilli powder, amchur and remaining salt.",
+      "Divide the dough and the filling into four equal portions.",
+      "Roll one dough ball into a small circle.",
+      "Place a portion of filling in the centre and bring the edges up to seal.",
+      "Flatten gently and roll into a paratha about 6 mm thick.",
+      "Cook on a hot tawa until bubbles appear, then flip.",
+      "Spread ghee on both sides and cook until golden. Serve with curd and pickle."
+    ],
+    "tips": [
+      "Let the mashed potatoes cool before filling — hot filling makes the dough soggy.",
+      "Roll gently and evenly so the filling does not break through."
+    ],
+    "subs": [
+      "Add ½ cup grated paneer to the filling.",
+      "Use leftover mashed potato from another meal."
+    ]
+  },
+  {
+    "id": 45,
+    "name": "White Sauce Pasta",
+    "category": "italian",
+    "diet": "veg",
+    "prep": "10 min",
+    "cook": "20 min",
+    "serves": "3",
+    "image": null,
+    "ingredients": [
+      "Pasta – 250 g",
+      "Butter – 3 tbsp",
+      "Maida – 2 tbsp",
+      "Milk – 2 cups (480 ml)",
+      "Garlic – 1 tbsp",
+      "Grated cheese – ½ cup",
+      "Capsicum – ½ cup",
+      "Carrot – ½ cup",
+      "Mixed herbs – 1 tsp",
+      "Black pepper – ½ tsp",
+      "Salt – 1 tsp"
+    ],
+    "steps": [
+      "Boil the pasta in generously salted water until al dente.",
+      "Drain, reserving ¼ cup of the pasta water.",
+      "Heat the butter in a wide pan and add the garlic.",
+      "Add the chopped capsicum and carrot and sauté for 3 minutes.",
+      "Add the maida and cook for 1 minute, stirring constantly.",
+      "Pour in the milk gradually while whisking to keep the sauce smooth.",
+      "Cook until the sauce thickens enough to coat the back of a spoon.",
+      "Add the cheese, herbs, pepper and salt.",
+      "Add the cooked pasta and toss to coat, loosening with pasta water if needed.",
+      "Serve hot."
+    ],
+    "tips": [
+      "Add the milk in a steady stream while whisking — that is what prevents lumps.",
+      "Take the pan off the heat before adding cheese so it melts smoothly."
+    ],
+    "subs": [
+      "Use oat milk and nutritional yeast for a vegan version.",
+      "Add 1 cup sautéed mushrooms."
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Chocolate Lava Cake",
+    "category": "bakery",
+    "diet": "veg",
+    "prep": "15 min",
+    "cook": "12 min",
+    "serves": "4",
+    "image": null,
+    "popular": true,
+    "ingredients": [
+      "Dark chocolate – 100 g",
+      "Butter – 100 g",
+      "Eggs – 2",
+      "Sugar – ¼ cup",
+      "Maida – ¼ cup",
+      "Cocoa powder – 1 tbsp",
+      "Vanilla extract – ½ tsp",
+      "Salt – a pinch"
+    ],
+    "steps": [
+      "Preheat the oven to 200°C.",
+      "Grease four small oven-safe ramekins generously with butter and dust with cocoa.",
+      "Melt the chocolate and butter together over a water bath or in short microwave bursts.",
+      "Whisk the eggs and sugar until slightly pale and fluffy.",
+      "Stir in the vanilla.",
+      "Fold the melted chocolate and butter into the eggs.",
+      "Sift in the flour, cocoa and salt and fold gently until just combined.",
+      "Divide the batter between the ramekins.",
+      "Bake for 10–12 minutes until the edges are set but the centres still wobble.",
+      "Rest for 1 minute, invert onto plates and serve immediately."
+    ],
+    "tips": [
+      "The timing is everything — check at 10 minutes and add a minute at a time.",
+      "Do not overmix once the flour goes in or the cake turns rubbery."
+    ],
+    "subs": [
+      "Add ½ tsp instant coffee powder to intensify the chocolate flavour.",
+      "Serve with vanilla ice cream or a dusting of icing sugar."
+    ]
+  }
+]
