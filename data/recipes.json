@@ -9,23 +9,8 @@
     "cook": "15 min",
     "time": "30 min",
     "serves": "4 people",
-    "ingredients": [
-      "500g – Chicken",
-      "2 – Onions",
-      "1 tbsp – Ginger Garlic Paste",
-      "2 tsp – Red Chilli Powder",
-      "1 cup – Curd"
-    ],
-    "steps": [
-      "Marinate the chicken with curd and spices.",
-      "Heat oil in a pan and add onions.",
-      "Add ginger garlic paste and saute.",
-      "Add tomatoes and cook until soft.",
-      "Add the marinated chicken and mix well.",
-      "Cover and cook for 15 minutes.",
-      "Garnish with coriander leaves.",
-      "Serve hot with rice or roti."
-    ],
+    "ingredients": ["500g – Chicken","2 – Onions","1 tbsp – Ginger Garlic Paste","2 tsp – Red Chilli Powder","1 cup – Curd"],
+    "steps": ["Marinate the chicken with curd and spices.","Heat oil in a pan and add onions.","Add ginger garlic paste and saute.","Add tomatoes and cook until soft.","Add the marinated chicken and mix well.","Cover and cook for 15 minutes.","Garnish with coriander leaves.","Serve hot with rice or roti."],
     "blog_url": "https://namiverse1.blogspot.com/2026/11/what-is-law-complete-indian-law.html"
   },
   {
@@ -38,23 +23,8 @@
     "cook": "10 min",
     "time": "20 min",
     "serves": "2 people",
-    "ingredients": [
-      "200g – Pasta",
-      "1 cup – Milk",
-      "2 tbsp – Butter",
-      "1 tbsp – Flour",
-      "1/2 cup – Cheese"
-    ],
-    "steps": [
-      "Boil pasta in salted water.",
-      "Melt butter in a pan.",
-      "Add flour and cook for 1 minute.",
-      "Pour milk slowly and stir continuously.",
-      "Add cheese and mix until smooth.",
-      "Add boiled pasta to the sauce.",
-      "Mix well and cook for 2 minutes.",
-      "Serve hot with herbs."
-    ],
+    "ingredients": ["200g – Pasta","1 cup – Milk","2 tbsp – Butter","1 tbsp – Flour","1/2 cup – Cheese"],
+    "steps": ["Boil pasta in salted water.","Melt butter in a pan.","Add flour and cook for 1 minute.","Pour milk slowly and stir continuously.","Add cheese and mix until smooth.","Add boiled pasta to the sauce.","Mix well and cook for 2 minutes.","Serve hot with herbs."],
     "blog_url": "https://yourblogname.blogspot.com/2024/05/creamy-pasta.html"
   },
   {
@@ -67,23 +37,8 @@
     "cook": "10 min",
     "time": "30 min",
     "serves": "2 people",
-    "ingredients": [
-      "2 – Burger Buns",
-      "1 – Potato (boiled & mashed)",
-      "1/2 cup – Bread Crumbs",
-      "1 tsp – Chilli Powder",
-      "2 tbsp – Oil"
-    ],
-    "steps": [
-      "Mix mashed potato, bread crumbs and spices.",
-      "Shape into patties.",
-      "Shallow fry patties until golden.",
-      "Slice buns and toast lightly.",
-      "Place patty on bun.",
-      "Add lettuce and tomato slices.",
-      "Top with cheese and sauces.",
-      "Cover with top bun and serve."
-    ],
+    "ingredients": ["2 – Burger Buns","1 – Potato (boiled & mashed)","1/2 cup – Bread Crumbs","1 tsp – Chilli Powder","2 tbsp – Oil"],
+    "steps": ["Mix mashed potato, bread crumbs and spices.","Shape into patties.","Shallow fry patties until golden.","Slice buns and toast lightly.","Place patty on bun.","Add lettuce and tomato slices.","Top with cheese and sauces.","Cover with top bun and serve."],
     "blog_url": ""
   },
   {
@@ -96,23 +51,8 @@
     "cook": "0 min",
     "time": "10 min",
     "serves": "2 people",
-    "ingredients": [
-      "2 – Avocados",
-      "1 – Tomato",
-      "1 – Onion",
-      "1 tbsp – Lemon Juice",
-      "1 tsp – Black Pepper"
-    ],
-    "steps": [
-      "Chop avocado, tomato and onion.",
-      "Add all ingredients to a bowl.",
-      "Drizzle lemon juice.",
-      "Sprinkle salt and pepper.",
-      "Toss gently to mix.",
-      "Garnish with fresh herbs.",
-      "Chill for 5 minutes.",
-      "Serve fresh."
-    ],
+    "ingredients": ["2 – Avocados","1 – Tomato","1 – Onion","1 tbsp – Lemon Juice","1 tsp – Black Pepper"],
+    "steps": ["Chop avocado, tomato and onion.","Add all ingredients to a bowl.","Drizzle lemon juice.","Sprinkle salt and pepper.","Toss gently to mix.","Garnish with fresh herbs.","Chill for 5 minutes.","Serve fresh."],
     "blog_url": ""
   },
   {
@@ -125,52 +65,22 @@
     "cook": "10 min",
     "time": "25 min",
     "serves": "2 people",
-    "ingredients": [
-      "500g – Beef Steak",
-      "2 tbsp – Olive Oil",
-      "1 tsp – Black Pepper",
-      "2 cloves – Garlic",
-      "1 tbsp – Butter"
-    ],
-    "steps": [
-      "Season steak with salt and pepper.",
-      "Heat olive oil in a pan.",
-      "Add garlic and saute.",
-      "Place steak in hot pan.",
-      "Cook 4 minutes each side.",
-      "Add butter and baste steak.",
-      "Rest steak for 5 minutes.",
-      "Slice and serve with sauce."
-    ],
+    "ingredients": ["500g – Beef Steak","2 tbsp – Olive Oil","1 tsp – Black Pepper","2 cloves – Garlic","1 tbsp – Butter"],
+    "steps": ["Season steak with salt and pepper.","Heat olive oil in a pan.","Add garlic and saute.","Place steak in hot pan.","Cook 4 minutes each side.","Add butter and baste steak.","Rest steak for 5 minutes.","Slice and serve with sauce."],
     "blog_url": ""
   },
   {
     "id": 6,
     "name": "Sushi Platter",
-    "category": "thai",
+    "category": "japanese",
     "diet": "nonveg",
     "img": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c",
     "prep": "30 min",
     "cook": "10 min",
     "time": "40 min",
     "serves": "3 people",
-    "ingredients": [
-      "2 cups – Sushi Rice",
-      "1 cup – Rice Vinegar",
-      "200g – Salmon",
-      "1 – Cucumber",
-      "4 sheets – Nori"
-    ],
-    "steps": [
-      "Cook sushi rice and cool it.",
-      "Mix rice with vinegar.",
-      "Slice salmon and cucumber.",
-      "Place nori on bamboo mat.",
-      "Spread rice over nori.",
-      "Add salmon and cucumber.",
-      "Roll tightly using mat.",
-      "Slice and serve with soy sauce."
-    ],
+    "ingredients": ["2 cups – Sushi Rice","1 cup – Rice Vinegar","200g – Salmon","1 – Cucumber","4 sheets – Nori"],
+    "steps": ["Cook sushi rice and cool it.","Mix rice with vinegar.","Slice salmon and cucumber.","Place nori on bamboo mat.","Spread rice over nori.","Add salmon and cucumber.","Roll tightly using mat.","Slice and serve with soy sauce."],
     "blog_url": ""
   },
   {
@@ -183,23 +93,8 @@
     "cook": "5 min",
     "time": "15 min",
     "serves": "2 people",
-    "ingredients": [
-      "1 cup – Flour",
-      "1 – Egg",
-      "1 cup – Milk",
-      "2 tbsp – Sugar",
-      "1 tsp – Baking Powder"
-    ],
-    "steps": [
-      "Mix flour, sugar and baking powder.",
-      "Add egg and milk.",
-      "Whisk until smooth batter.",
-      "Heat a non-stick pan.",
-      "Pour a ladle of batter.",
-      "Cook until bubbles appear.",
-      "Flip and cook other side.",
-      "Serve with honey or syrup."
-    ],
+    "ingredients": ["1 cup – Flour","1 – Egg","1 cup – Milk","2 tbsp – Sugar","1 tsp – Baking Powder"],
+    "steps": ["Mix flour, sugar and baking powder.","Add egg and milk.","Whisk until smooth batter.","Heat a non-stick pan.","Pour a ladle of batter.","Cook until bubbles appear.","Flip and cook other side.","Serve with honey or syrup."],
     "blog_url": ""
   },
   {
@@ -212,23 +107,8 @@
     "cook": "30 min",
     "time": "50 min",
     "serves": "6 people",
-    "ingredients": [
-      "2 cups – Flour",
-      "1 cup – Sugar",
-      "1/2 cup – Cocoa Powder",
-      "2 – Eggs",
-      "1 cup – Milk"
-    ],
-    "steps": [
-      "Preheat oven to 180°C.",
-      "Mix dry ingredients together.",
-      "Add eggs and milk.",
-      "Beat until smooth batter.",
-      "Pour into greased cake tin.",
-      "Bake for 30 minutes.",
-      "Cool and slice the cake.",
-      "Serve with chocolate frosting."
-    ],
+    "ingredients": ["2 cups – Flour","1 cup – Sugar","1/2 cup – Cocoa Powder","2 – Eggs","1 cup – Milk"],
+    "steps": ["Preheat oven to 180°C.","Mix dry ingredients together.","Add eggs and milk.","Beat until smooth batter.","Pour into greased cake tin.","Bake for 30 minutes.","Cool and slice the cake.","Serve with chocolate frosting."],
     "blog_url": ""
   },
   {
@@ -241,23 +121,8 @@
     "cook": "30 min",
     "time": "50 min",
     "serves": "4 people",
-    "ingredients": [
-      "500g – Chicken",
-      "2 cups – Basmati Rice",
-      "1 cup – Yogurt",
-      "2 – Onions (fried)",
-      "1 tbsp – Biryani Masala"
-    ],
-    "steps": [
-      "Marinate chicken with yogurt and spices.",
-      "Soak rice for 30 minutes.",
-      "Fry onions until golden.",
-      "Cook chicken in a pot.",
-      "Boil rice until 70% done.",
-      "Layer rice over chicken.",
-      "Cover and cook on low heat.",
-      "Garnish with mint and serve."
-    ],
+    "ingredients": ["500g – Chicken","2 cups – Basmati Rice","1 cup – Yogurt","2 – Onions (fried)","1 tbsp – Biryani Masala"],
+    "steps": ["Marinate chicken with yogurt and spices.","Soak rice for 30 minutes.","Fry onions until golden.","Cook chicken in a pot.","Boil rice until 70% done.","Layer rice over chicken.","Cover and cook on low heat.","Garnish with mint and serve."],
     "blog_url": ""
   },
   {
@@ -270,23 +135,8 @@
     "cook": "20 min",
     "time": "35 min",
     "serves": "3 people",
-    "ingredients": [
-      "250g – Paneer",
-      "2 – Tomatoes",
-      "1 – Onion",
-      "2 tbsp – Butter",
-      "1/2 cup – Cream"
-    ],
-    "steps": [
-      "Boil tomatoes and onions.",
-      "Blend into a smooth paste.",
-      "Heat butter in a pan.",
-      "Add paste and cook for 5 minutes.",
-      "Add cream and mix well.",
-      "Add paneer cubes.",
-      "Cook for 5 minutes.",
-      "Serve hot with naan or roti."
-    ],
+    "ingredients": ["250g – Paneer","2 – Tomatoes","1 – Onion","2 tbsp – Butter","1/2 cup – Cream"],
+    "steps": ["Boil tomatoes and onions.","Blend into a smooth paste.","Heat butter in a pan.","Add paste and cook for 5 minutes.","Add cream and mix well.","Add paneer cubes.","Cook for 5 minutes.","Serve hot with naan or roti."],
     "blog_url": ""
   },
   {
@@ -299,23 +149,8 @@
     "cook": "15 min",
     "time": "35 min",
     "serves": "2 people",
-    "ingredients": [
-      "2 cups – Dosa Batter",
-      "3 – Potatoes (boiled)",
-      "1 – Onion",
-      "1 tsp – Mustard Seeds",
-      "2 tbsp – Oil"
-    ],
-    "steps": [
-      "Heat oil and add mustard seeds.",
-      "Add onions and saute until golden.",
-      "Add turmeric and mashed potatoes.",
-      "Mix well and cook for 2 minutes.",
-      "Heat a dosa pan and pour batter.",
-      "Spread evenly and drizzle oil.",
-      "Place potato filling in center.",
-      "Fold and serve hot with chutney."
-    ],
+    "ingredients": ["2 cups – Dosa Batter","3 – Potatoes (boiled)","1 – Onion","1 tsp – Mustard Seeds","2 tbsp – Oil"],
+    "steps": ["Heat oil and add mustard seeds.","Add onions and saute until golden.","Add turmeric and mashed potatoes.","Mix well and cook for 2 minutes.","Heat a dosa pan and pour batter.","Spread evenly and drizzle oil.","Place potato filling in center.","Fold and serve hot with chutney."],
     "blog_url": ""
   },
   {
@@ -328,22 +163,8 @@
     "cook": "20 min",
     "time": "45 min",
     "serves": "3 people",
-    "ingredients": [
-      "1 cup – Chickpeas (soaked)",
-      "2 – Onions",
-      "2 – Tomatoes",
-      "2 cups – Flour",
-      "1/2 cup – Yogurt"
-    ],
-    "steps": [
-      "Pressure cook chickpeas until soft.",
-      "Saute onions, tomatoes and spices.",
-      "Add chickpeas and simmer for 10 minutes.",
-      "Knead flour with yogurt and water.",
-      "Roll into small circles.",
-      "Deep fry until puffed and golden.",
-      "Serve hot with chole."
-    ],
+    "ingredients": ["1 cup – Chickpeas (soaked)","2 – Onions","2 – Tomatoes","2 cups – Flour","1/2 cup – Yogurt"],
+    "steps": ["Pressure cook chickpeas until soft.","Saute onions, tomatoes and spices.","Add chickpeas and simmer for 10 minutes.","Knead flour with yogurt and water.","Roll into small circles.","Deep fry until puffed and golden.","Serve hot with chole."],
     "blog_url": ""
   },
   {
@@ -356,23 +177,8 @@
     "cook": "40 min",
     "time": "60 min",
     "serves": "4 people",
-    "ingredients": [
-      "500g – Mutton",
-      "2 – Onions",
-      "1 cup – Yogurt",
-      "2 tsp – Kashmiri Chilli Powder",
-      "1 tbsp – Garam Masala"
-    ],
-    "steps": [
-      "Marinate mutton with yogurt and spices.",
-      "Heat oil and fry onions until brown.",
-      "Add mutton and cook on high heat.",
-      "Add water and cover.",
-      "Cook on low heat for 40 minutes.",
-      "Add garam masala and mix.",
-      "Garnish with coriander.",
-      "Serve hot with rice."
-    ],
+    "ingredients": ["500g – Mutton","2 – Onions","1 cup – Yogurt","2 tsp – Kashmiri Chilli Powder","1 tbsp – Garam Masala"],
+    "steps": ["Marinate mutton with yogurt and spices.","Heat oil and fry onions until brown.","Add mutton and cook on high heat.","Add water and cover.","Cook on low heat for 40 minutes.","Add garam masala and mix.","Garnish with coriander.","Serve hot with rice."],
     "blog_url": ""
   },
   {
@@ -385,23 +191,8 @@
     "cook": "10 min",
     "time": "20 min",
     "serves": "2 people",
-    "ingredients": [
-      "2 cups – Cooked Rice",
-      "1 cup – Mixed Vegetables",
-      "2 tbsp – Soy Sauce",
-      "1 tsp – Vinegar",
-      "2 tbsp – Oil"
-    ],
-    "steps": [
-      "Heat oil in a wok.",
-      "Add vegetables and stir fry on high heat.",
-      "Add cooked rice and mix well.",
-      "Add soy sauce and vinegar.",
-      "Toss everything together.",
-      "Cook for 2 minutes.",
-      "Garnish with spring onions.",
-      "Serve hot."
-    ],
+    "ingredients": ["2 cups – Cooked Rice","1 cup – Mixed Vegetables","2 tbsp – Soy Sauce","1 tsp – Vinegar","2 tbsp – Oil"],
+    "steps": ["Heat oil in a wok.","Add vegetables and stir fry on high heat.","Add cooked rice and mix well.","Add soy sauce and vinegar.","Toss everything together.","Cook for 2 minutes.","Garnish with spring onions.","Serve hot."],
     "blog_url": ""
   },
   {
@@ -414,23 +205,8 @@
     "cook": "20 min",
     "time": "35 min",
     "serves": "4 people",
-    "ingredients": [
-      "1 cup – Milk Powder",
-      "2 tbsp – Flour",
-      "1/4 cup – Milk",
-      "1 cup – Sugar",
-      "2 cups – Water"
-    ],
-    "steps": [
-      "Mix milk powder, flour and milk into a dough.",
-      "Shape into small smooth balls.",
-      "Deep fry on low heat until golden.",
-      "Boil sugar and water to make syrup.",
-      "Add fried balls to warm syrup.",
-      "Let them soak for 15 minutes.",
-      "Garnish with pistachios.",
-      "Serve warm."
-    ],
+    "ingredients": ["1 cup – Milk Powder","2 tbsp – Flour","1/4 cup – Milk","1 cup – Sugar","2 cups – Water"],
+    "steps": ["Mix milk powder, flour and milk into a dough.","Shape into small smooth balls.","Deep fry on low heat until golden.","Boil sugar and water to make syrup.","Add fried balls to warm syrup.","Let them soak for 15 minutes.","Garnish with pistachios.","Serve warm."],
     "blog_url": ""
   },
   {
@@ -443,22 +219,8 @@
     "cook": "20 min",
     "time": "35 min",
     "serves": "3 people",
-    "ingredients": [
-      "2 cups – Idli Batter",
-      "1 cup – Toor Dal",
-      "1 – Onion",
-      "1 tbsp – Sambar Powder",
-      "2 tbsp – Oil"
-    ],
-    "steps": [
-      "Steam idli batter in idli plates for 10 minutes.",
-      "Pressure cook toor dal until soft.",
-      "Heat oil and saute onions and tomatoes.",
-      "Add sambar powder and cooked dal.",
-      "Simmer for 10 minutes.",
-      "Garnish with coriander leaves.",
-      "Serve hot idlis with sambar."
-    ],
+    "ingredients": ["2 cups – Idli Batter","1 cup – Toor Dal","1 – Onion","1 tbsp – Sambar Powder","2 tbsp – Oil"],
+    "steps": ["Steam idli batter in idli plates for 10 minutes.","Pressure cook toor dal until soft.","Heat oil and saute onions and tomatoes.","Add sambar powder and cooked dal.","Simmer for 10 minutes.","Garnish with coriander leaves.","Serve hot idlis with sambar."],
     "blog_url": ""
   },
   {
@@ -471,22 +233,8 @@
     "cook": "20 min",
     "time": "35 min",
     "serves": "3 people",
-    "ingredients": [
-      "3 – Potatoes (boiled)",
-      "1 cup – Mixed Vegetables",
-      "2 – Onions",
-      "2 tbsp – Pav Bhaji Masala",
-      "4 – Pav Buns"
-    ],
-    "steps": [
-      "Mash boiled potatoes and vegetables.",
-      "Heat butter and saute onions.",
-      "Add tomatoes and pav bhaji masala.",
-      "Add mashed vegetables and mix well.",
-      "Cook for 10 minutes.",
-      "Toast pav buns with butter.",
-      "Serve hot with chopped onions and lemon."
-    ],
+    "ingredients": ["3 – Potatoes (boiled)","1 cup – Mixed Vegetables","2 – Onions","2 tbsp – Pav Bhaji Masala","4 – Pav Buns"],
+    "steps": ["Mash boiled potatoes and vegetables.","Heat butter and saute onions.","Add tomatoes and pav bhaji masala.","Add mashed vegetables and mix well.","Cook for 10 minutes.","Toast pav buns with butter.","Serve hot with chopped onions and lemon."],
     "blog_url": ""
   },
   {
@@ -499,23 +247,8 @@
     "cook": "20 min",
     "time": "35 min",
     "serves": "4 people",
-    "ingredients": [
-      "500g – Fish",
-      "1 cup – Coconut Milk",
-      "1 – Onion",
-      "1 tbsp – Ginger Garlic Paste",
-      "2 tsp – Red Chilli Powder"
-    ],
-    "steps": [
-      "Clean and marinate fish with turmeric and salt.",
-      "Heat oil and fry onions until golden.",
-      "Add ginger garlic paste and spices.",
-      "Add coconut milk and bring to boil.",
-      "Gently add fish pieces.",
-      "Cook for 10 minutes on low heat.",
-      "Garnish with curry leaves.",
-      "Serve hot with rice."
-    ],
+    "ingredients": ["500g – Fish","1 cup – Coconut Milk","1 – Onion","1 tbsp – Ginger Garlic Paste","2 tsp – Red Chilli Powder"],
+    "steps": ["Clean and marinate fish with turmeric and salt.","Heat oil and fry onions until golden.","Add ginger garlic paste and spices.","Add coconut milk and bring to boil.","Gently add fish pieces.","Cook for 10 minutes on low heat.","Garnish with curry leaves.","Serve hot with rice."],
     "blog_url": ""
   },
   {
@@ -528,22 +261,8 @@
     "cook": "10 min",
     "time": "20 min",
     "serves": "2 people",
-    "ingredients": [
-      "2 cups – Cooked Rice",
-      "2 – Eggs",
-      "1 – Onion",
-      "2 tbsp – Soy Sauce",
-      "2 tbsp – Oil"
-    ],
-    "steps": [
-      "Heat oil and scramble eggs.",
-      "Add onions and saute.",
-      "Add cooked rice and mix well.",
-      "Add soy sauce and pepper.",
-      "Toss on high heat for 2 minutes.",
-      "Garnish with spring onions.",
-      "Serve hot."
-    ],
+    "ingredients": ["2 cups – Cooked Rice","2 – Eggs","1 – Onion","2 tbsp – Soy Sauce","2 tbsp – Oil"],
+    "steps": ["Heat oil and scramble eggs.","Add onions and saute.","Add cooked rice and mix well.","Add soy sauce and pepper.","Toss on high heat for 2 minutes.","Garnish with spring onions.","Serve hot."],
     "blog_url": ""
   },
   {
@@ -556,23 +275,8 @@
     "cook": "20 min",
     "time": "30 min",
     "serves": "3 people",
-    "ingredients": [
-      "1 cup – Toor Dal",
-      "1 – Onion",
-      "2 – Tomatoes",
-      "1 tsp – Cumin Seeds",
-      "2 tbsp – Ghee"
-    ],
-    "steps": [
-      "Pressure cook dal with turmeric.",
-      "Heat ghee and add cumin seeds.",
-      "Add onions and saute until golden.",
-      "Add tomatoes and cook until soft.",
-      "Add cooked dal and mix well.",
-      "Simmer for 5 minutes.",
-      "Garnish with coriander.",
-      "Serve hot with rice or roti."
-    ],
+    "ingredients": ["1 cup – Toor Dal","1 – Onion","2 – Tomatoes","1 tsp – Cumin Seeds","2 tbsp – Ghee"],
+    "steps": ["Pressure cook dal with turmeric.","Heat ghee and add cumin seeds.","Add onions and saute until golden.","Add tomatoes and cook until soft.","Add cooked dal and mix well.","Simmer for 5 minutes.","Garnish with coriander.","Serve hot with rice or roti."],
     "blog_url": ""
   },
   {
@@ -585,22 +289,8 @@
     "cook": "15 min",
     "time": "35 min",
     "serves": "3 people",
-    "ingredients": [
-      "1 cup – Grated Cabbage",
-      "1/2 cup – Grated Carrot",
-      "1/2 cup – Flour",
-      "2 tbsp – Soy Sauce",
-      "2 tbsp – Oil"
-    ],
-    "steps": [
-      "Mix vegetables, flour and spices.",
-      "Shape into small balls.",
-      "Deep fry until golden and crispy.",
-      "Heat oil and saute garlic and onions.",
-      "Add soy sauce and water.",
-      "Add fried balls and toss well.",
-      "Serve hot as a snack."
-    ],
+    "ingredients": ["1 cup – Grated Cabbage","1/2 cup – Grated Carrot","1/2 cup – Flour","2 tbsp – Soy Sauce","2 tbsp – Oil"],
+    "steps": ["Mix vegetables, flour and spices.","Shape into small balls.","Deep fry until golden and crispy.","Heat oil and saute garlic and onions.","Add soy sauce and water.","Add fried balls and toss well.","Serve hot as a snack."],
     "blog_url": ""
   },
   {
@@ -613,22 +303,8 @@
     "cook": "15 min",
     "time": "25 min",
     "serves": "2 people",
-    "ingredients": [
-      "4 – Tomatoes",
-      "1 – Onion",
-      "2 cloves – Garlic",
-      "1 tbsp – Butter",
-      "1 tsp – Black Pepper"
-    ],
-    "steps": [
-      "Boil tomatoes, onion and garlic.",
-      "Blend into a smooth puree.",
-      "Heat butter in a pan.",
-      "Add puree and cook for 5 minutes.",
-      "Add water and bring to boil.",
-      "Season with salt and pepper.",
-      "Serve hot with croutons."
-    ],
+    "ingredients": ["4 – Tomatoes","1 – Onion","2 cloves – Garlic","1 tbsp – Butter","1 tsp – Black Pepper"],
+    "steps": ["Boil tomatoes, onion and garlic.","Blend into a smooth puree.","Heat butter in a pan.","Add puree and cook for 5 minutes.","Add water and bring to boil.","Season with salt and pepper.","Serve hot with croutons."],
     "blog_url": ""
   },
   {
@@ -641,22 +317,8 @@
     "cook": "15 min",
     "time": "35 min",
     "serves": "3 people",
-    "ingredients": [
-      "500g – Chicken",
-      "2 tbsp – Curd",
-      "1 tsp – Red Chilli Powder",
-      "1 tbsp – Ginger Garlic Paste",
-      "2 tbsp – Oil"
-    ],
-    "steps": [
-      "Marinate chicken with curd and spices.",
-      "Rest for 30 minutes.",
-      "Deep fry until golden and crispy.",
-      "Heat oil and saute curry leaves.",
-      "Add fried chicken and toss.",
-      "Garnish with lemon juice.",
-      "Serve hot as a starter."
-    ],
+    "ingredients": ["500g – Chicken","2 tbsp – Curd","1 tsp – Red Chilli Powder","1 tbsp – Ginger Garlic Paste","2 tbsp – Oil"],
+    "steps": ["Marinate chicken with curd and spices.","Rest for 30 minutes.","Deep fry until golden and crispy.","Heat oil and saute curry leaves.","Add fried chicken and toss.","Garnish with lemon juice.","Serve hot as a starter."],
     "blog_url": ""
   },
   {
@@ -669,23 +331,8 @@
     "cook": "20 min",
     "time": "30 min",
     "serves": "4 people",
-    "ingredients": [
-      "1 cup – Gram Flour",
-      "1 cup – Ghee",
-      "2 cups – Sugar",
-      "1/2 cup – Water",
-      "1 tsp – Cardamom Powder"
-    ],
-    "steps": [
-      "Heat ghee and add gram flour.",
-      "Roast until golden and set aside.",
-      "Boil sugar and water to make syrup.",
-      "Add roasted flour and mix well.",
-      "Stir continuously until thick.",
-      "Pour into a greased tray.",
-      "Cool and cut into squares.",
-      "Serve as a sweet."
-    ],
+    "ingredients": ["1 cup – Gram Flour","1 cup – Ghee","2 cups – Sugar","1/2 cup – Water","1 tsp – Cardamom Powder"],
+    "steps": ["Heat ghee and add gram flour.","Roast until golden and set aside.","Boil sugar and water to make syrup.","Add roasted flour and mix well.","Stir continuously until thick.","Pour into a greased tray.","Cool and cut into squares.","Serve as a sweet."],
     "blog_url": ""
   },
   {
@@ -698,329 +345,148 @@
     "cook": "0 min",
     "time": "5 min",
     "serves": "2 people",
-    "ingredients": [
-      "2 – Bananas",
-      "1 cup – Milk",
-      "2 tbsp – Honey",
-      "1/2 cup – Curd",
-      "1 tsp – Cardamom Powder"
-    ],
-    "steps": [
-      "Peel and chop bananas.",
-      "Add all ingredients to a blender.",
-      "Blend until smooth and creamy.",
-      "Pour into serving glasses.",
-      "Garnish with banana slices.",
-      "Serve chilled."
-    ],
+    "ingredients": ["2 – Bananas","1 cup – Milk","2 tbsp – Honey","1/2 cup – Curd","1 tsp – Cardamom Powder"],
+    "steps": ["Peel and chop bananas.","Add all ingredients to a blender.","Blend until smooth and creamy.","Pour into serving glasses.","Garnish with banana slices.","Serve chilled."],
     "blog_url": ""
   },
   {
     "id": 26,
     "name": "Indian Shahi Paneer Masala",
-    "category": "Indian",
+    "category": "indian",
     "diet": "veg",
-    "img": "View image search",
+    "img": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7",
     "prep": "15 min",
     "cook": "25 min",
     "time": "40 min",
     "serves": "2-4 people",
-    "ingredients": [
-      "Paneer – 2 cups / 300 g",
-      "Cashew paste – 2 tbsp",
-      "Cream – 2 tbsp",
-      "Tomato – 2 medium / 1 cup",
-      "Ginger-garlic paste – 1 tsp",
-      "Garam masala – ½ tsp",
-      "Red chilli powder – ½ tsp",
-      "Salt – to taste",
-      "Water or stock – as required",
-      "Cooking oil – 1–2 tbsp"
-    ],
-    "steps": [
-      "Sauté ginger-garlic paste and tomato until soft.",
-      "Blend into a smooth puree and strain.",
-      "Return to pan, add cashew paste and spices; simmer.",
-      "Add paneer cubes and cream; simmer briefly.",
-      "Garnish with coriander and serve hot with naan."
-    ],
+    "ingredients": ["Paneer – 2 cups / 300 g","Cashew paste – 2 tbsp","Cream – 2 tbsp","Tomato – 2 medium / 1 cup","Ginger-garlic paste – 1 tsp","Garam masala – ½ tsp","Red chilli powder – ½ tsp","Salt – to taste","Water or stock – as required","Cooking oil – 1–2 tbsp"],
+    "steps": ["Sauté ginger-garlic paste and tomato until soft.","Blend into a smooth puree and strain.","Return to pan, add cashew paste and spices; simmer.","Add paneer cubes and cream; simmer briefly.","Garnish with coriander and serve hot with naan."],
     "blog_url": ""
   },
   {
     "id": 27,
     "name": "Indian Tandoori Chicken Masala",
-    "category": "Indian",
+    "category": "indian",
     "diet": "nonveg",
-    "img": "View image search",
+    "img": "https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f",
     "prep": "30 min",
     "cook": "25 min",
     "time": "55 min",
     "serves": "2-4 people",
-    "ingredients": [
-      "Chicken – 2 cups / 300 g",
-      "Yogurt – ½ cup",
-      "Tandoori masala – 2 tsp",
-      "Ginger-garlic paste – 1 tsp",
-      "Lemon juice – 1 tbsp",
-      "Red chilli powder – 1 tsp",
-      "Salt – to taste",
-      "Cooking oil – 1–2 tbsp"
-    ],
-    "steps": [
-      "Marinate chicken with yogurt, tandoori masala, ginger-garlic paste, lemon juice and salt for 30 minutes.",
-      "Heat oil in a pan or grill.",
-      "Cook chicken until charred and fully cooked.",
-      "Serve hot with mint chutney and onion rings."
-    ],
+    "ingredients": ["Chicken – 2 cups / 300 g","Yogurt – ½ cup","Tandoori masala – 2 tsp","Ginger-garlic paste – 1 tsp","Lemon juice – 1 tbsp","Red chilli powder – 1 tsp","Salt – to taste","Cooking oil – 1–2 tbsp"],
+    "steps": ["Marinate chicken with yogurt, tandoori masala, ginger-garlic paste, lemon juice and salt for 30 minutes.","Heat oil in a pan or grill.","Cook chicken until charred and fully cooked.","Serve hot with mint chutney and onion rings."],
     "blog_url": ""
   },
   {
     "id": 28,
     "name": "Indian Dal Makhani Masala",
-    "category": "Indian",
+    "category": "indian",
     "diet": "veg",
-    "img": "View image search",
+    "img": "https://images.unsplash.com/photo-1546833999-b9f581a1996d",
     "prep": "15 min",
     "cook": "40 min",
     "time": "55 min",
     "serves": "2-4 people",
-    "ingredients": [
-      "Black lentils – 1 cup / 200 g",
-      "Kidney beans – ½ cup / 100 g",
-      "Butter – 2 tbsp",
-      "Cream – 2 tbsp",
-      "Tomato puree – 1 cup",
-      "Ginger-garlic paste – 1 tsp",
-      "Garam masala – ½ tsp",
-      "Red chilli powder – ½ tsp",
-      "Salt – to taste",
-      "Water – as required"
-    ],
-    "steps": [
-      "Soak lentils and kidney beans overnight; boil until soft.",
-      "Heat butter, sauté ginger-garlic paste and tomato puree.",
-      "Add spices and boiled lentils; simmer for 20 minutes.",
-      "Stir in cream and butter; simmer briefly.",
-      "Garnish with coriander and serve with roti."
-    ],
+    "ingredients": ["Black lentils – 1 cup / 200 g","Kidney beans – ½ cup / 100 g","Butter – 2 tbsp","Cream – 2 tbsp","Tomato puree – 1 cup","Ginger-garlic paste – 1 tsp","Garam masala – ½ tsp","Red chilli powder – ½ tsp","Salt – to taste","Water – as required"],
+    "steps": ["Soak lentils and kidney beans overnight; boil until soft.","Heat butter, sauté ginger-garlic paste and tomato puree.","Add spices and boiled lentils; simmer for 20 minutes.","Stir in cream and butter; simmer briefly.","Garnish with coriander and serve with roti."],
     "blog_url": ""
   },
   {
     "id": 29,
     "name": "Indian Methi Malai Chicken Masala",
-    "category": "Indian",
+    "category": "indian",
     "diet": "nonveg",
-    "img": "View image search",
+    "img": "https://images.unsplash.com/photo-1565557623262-b51c2513a641",
     "prep": "20 min",
     "cook": "25 min",
     "time": "45 min",
     "serves": "2-4 people",
-    "ingredients": [
-      "Chicken – 2 cups / 300 g",
-      "Fenugreek leaves (methi) – ½ cup",
-      "Cream – 2 tbsp",
-      "Onion – 1 medium / ½ cup",
-      "Ginger-garlic paste – 1 tsp",
-      "Garam masala – ½ tsp",
-      "Turmeric – ½ tsp",
-      "Salt – to taste",
-      "Water or stock – as required",
-      "Cooking oil – 1–2 tbsp"
-    ],
-    "steps": [
-      "Sauté onion and ginger-garlic paste until golden.",
-      "Add chicken and spices; cook until sealed.",
-      "Add methi leaves and a little water; cook until chicken is tender.",
-      "Stir in cream and simmer briefly.",
-      "Garnish with coriander and serve hot."
-    ],
+    "ingredients": ["Chicken – 2 cups / 300 g","Fenugreek leaves (methi) – ½ cup","Cream – 2 tbsp","Onion – 1 medium / ½ cup","Ginger-garlic paste – 1 tsp","Garam masala – ½ tsp","Turmeric – ½ tsp","Salt – to taste","Water or stock – as required","Cooking oil – 1–2 tbsp"],
+    "steps": ["Sauté onion and ginger-garlic paste until golden.","Add chicken and spices; cook until sealed.","Add methi leaves and a little water; cook until chicken is tender.","Stir in cream and simmer briefly.","Garnish with coriander and serve hot."],
     "blog_url": ""
   },
   {
     "id": 30,
     "name": "Indian Aloo Gobi Masala",
-    "category": "Indian",
+    "category": "indian",
     "diet": "veg",
-    "img": "View image search",
+    "img": "https://images.unsplash.com/photo-1606491956689-2ea866880c84",
     "prep": "15 min",
     "cook": "20 min",
     "time": "35 min",
     "serves": "2-4 people",
-    "ingredients": [
-      "Potato – 1 cup / 150 g",
-      "Cauliflower – 1 cup / 150 g",
-      "Onion – 1 medium / ½ cup",
-      "Tomato – 1 medium / ½ cup",
-      "Turmeric – ½ tsp",
-      "Cumin seeds – 1 tsp",
-      "Garam masala – ½ tsp",
-      "Salt – to taste",
-      "Cooking oil – 1–2 tbsp",
-      "Fresh coriander – for garnish"
-    ],
-    "steps": [
-      "Heat oil and temper cumin seeds.",
-      "Add onion and sauté until golden.",
-      "Add potato and cauliflower; cook for 5 minutes.",
-      "Add tomato, turmeric and salt; cover and cook until tender.",
-      "Sprinkle garam masala and garnish with coriander."
-    ],
+    "ingredients": ["Potato – 1 cup / 150 g","Cauliflower – 1 cup / 150 g","Onion – 1 medium / ½ cup","Tomato – 1 medium / ½ cup","Turmeric – ½ tsp","Cumin seeds – 1 tsp","Garam masala – ½ tsp","Salt – to taste","Cooking oil – 1–2 tbsp","Fresh coriander – for garnish"],
+    "steps": ["Heat oil and temper cumin seeds.","Add onion and sauté until golden.","Add potato and cauliflower; cook for 5 minutes.","Add tomato, turmeric and salt; cover and cook until tender.","Sprinkle garam masala and garnish with coriander."],
     "blog_url": ""
   },
   {
     "id": 31,
     "name": "Indian Prawn Masala",
-    "category": "Indian",
+    "category": "indian",
     "diet": "nonveg",
-    "img": "View image search",
+    "img": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2",
     "prep": "15 min",
     "cook": "15 min",
     "time": "30 min",
     "serves": "2-4 people",
-    "ingredients": [
-      "Prawns – 2 cups / 300 g",
-      "Onion – 1 medium / ½ cup",
-      "Tomato – 1 medium / ½ cup",
-      "Ginger-garlic paste – 1 tsp",
-      "Red chilli powder – 1 tsp",
-      "Turmeric – ½ tsp",
-      "Curry leaves – 1 sprig",
-      "Salt – to taste",
-      "Cooking oil – 1–2 tbsp",
-      "Lemon juice – 1 tbsp"
-    ],
-    "steps": [
-      "Marinate prawns with turmeric, chilli powder and salt.",
-      "Heat oil, add curry leaves and onion; sauté until golden.",
-      "Add ginger-garlic paste and tomato; cook until soft.",
-      "Add prawns and cook for 5–7 minutes until done.",
-      "Finish with lemon juice and garnish with coriander."
-    ],
+    "ingredients": ["Prawns – 2 cups / 300 g","Onion – 1 medium / ½ cup","Tomato – 1 medium / ½ cup","Ginger-garlic paste – 1 tsp","Red chilli powder – 1 tsp","Turmeric – ½ tsp","Curry leaves – 1 sprig","Salt – to taste","Cooking oil – 1–2 tbsp","Lemon juice – 1 tbsp"],
+    "steps": ["Marinate prawns with turmeric, chilli powder and salt.","Heat oil, add curry leaves and onion; sauté until golden.","Add ginger-garlic paste and tomato; cook until soft.","Add prawns and cook for 5–7 minutes until done.","Finish with lemon juice and garnish with coriander."],
     "blog_url": ""
   },
   {
     "id": 32,
     "name": "Indian Baingan Bharta Masala",
-    "category": "Indian",
+    "category": "indian",
     "diet": "veg",
-    "img": "View image search",
+    "img": "https://images.unsplash.com/photo-1610192244261-3f33de3f55e4",
     "prep": "20 min",
     "cook": "25 min",
     "time": "45 min",
     "serves": "2-4 people",
-    "ingredients": [
-      "Brinjal (eggplant) – 2 large / 500 g",
-      "Onion – 1 medium / ½ cup",
-      "Tomato – 2 medium / 1 cup",
-      "Green chilli – 1–2",
-      "Ginger-garlic paste – 1 tsp",
-      "Cumin seeds – 1 tsp",
-      "Garam masala – ½ tsp",
-      "Salt – to taste",
-      "Cooking oil – 1–2 tbsp",
-      "Fresh coriander – for garnish"
-    ],
-    "steps": [
-      "Roast brinjal over flame until skin is charred; peel and mash.",
-      "Heat oil and temper cumin seeds.",
-      "Sauté onion, green chilli and ginger-garlic paste.",
-      "Add tomato and cook until soft.",
-      "Add mashed brinjal, salt and garam masala; cook for 5–7 minutes.",
-      "Garnish with coriander and serve with roti."
-    ],
+    "ingredients": ["Brinjal (eggplant) – 2 large / 500 g","Onion – 1 medium / ½ cup","Tomato – 2 medium / 1 cup","Green chilli – 1–2","Ginger-garlic paste – 1 tsp","Cumin seeds – 1 tsp","Garam masala – ½ tsp","Salt – to taste","Cooking oil – 1–2 tbsp","Fresh coriander – for garnish"],
+    "steps": ["Roast brinjal over flame until skin is charred; peel and mash.","Heat oil and temper cumin seeds.","Sauté onion, green chilli and ginger-garlic paste.","Add tomato and cook until soft.","Add mashed brinjal, salt and garam masala; cook for 5–7 minutes.","Garnish with coriander and serve with roti."],
     "blog_url": ""
   },
   {
     "id": 33,
     "name": "Indian Kadai Chicken Masala",
-    "category": "Indian",
+    "category": "indian",
     "diet": "nonveg",
-    "img": "View image search",
+    "img": "https://images.unsplash.com/photo-1600891964092-4316c288032e",
     "prep": "20 min",
     "cook": "25 min",
     "time": "45 min",
     "serves": "2-4 people",
-    "ingredients": [
-      "Chicken – 2 cups / 300 g",
-      "Bell peppers – ½ cup (cubed)",
-      "Onion – 1 medium / ½ cup",
-      "Tomato – 1 medium / ½ cup",
-      "Ginger-garlic paste – 1 tsp",
-      "Coriander seeds – 1 tsp (crushed)",
-      "Red chilli powder – 1 tsp",
-      "Garam masala – ½ tsp",
-      "Salt – to taste",
-      "Cooking oil – 1–2 tbsp"
-    ],
-    "steps": [
-      "Heat oil and sauté onion until golden.",
-      "Add ginger-garlic paste, tomato and spices; cook until oil separates.",
-      "Add chicken and cook until sealed.",
-      "Add bell peppers and a splash of water; cover and cook until chicken is tender.",
-      "Sprinkle garam masala and garnish with coriander."
-    ],
+    "ingredients": ["Chicken – 2 cups / 300 g","Bell peppers – ½ cup (cubed)","Onion – 1 medium / ½ cup","Tomato – 1 medium / ½ cup","Ginger-garlic paste – 1 tsp","Coriander seeds – 1 tsp (crushed)","Red chilli powder – 1 tsp","Garam masala – ½ tsp","Salt – to taste","Cooking oil – 1–2 tbsp"],
+    "steps": ["Heat oil and sauté onion until golden.","Add ginger-garlic paste, tomato and spices; cook until oil separates.","Add chicken and cook until sealed.","Add bell peppers and a splash of water; cover and cook until chicken is tender.","Sprinkle garam masala and garnish with coriander."],
     "blog_url": ""
   },
   {
     "id": 34,
     "name": "Indian Rajma Masala",
-    "category": "Indian",
+    "category": "indian",
     "diet": "veg",
-    "img": "View image search",
-    "prep": "15 min (plus soaking)",
+    "img": "https://images.unsplash.com/photo-1585937421612-70a008356fbe",
+    "prep": "15 min",
     "cook": "30 min",
     "time": "45 min",
     "serves": "2-4 people",
-    "ingredients": [
-      "Kidney beans (rajma) – 1 cup / 200 g",
-      "Onion – 1 medium / ½ cup",
-      "Tomato – 2 medium / 1 cup",
-      "Ginger-garlic paste – 1 tsp",
-      "Cumin seeds – 1 tsp",
-      "Coriander powder – 1 tsp",
-      "Red chilli powder – ½ tsp",
-      "Garam masala – ½ tsp",
-      "Salt – to taste",
-      "Cooking oil – 1–2 tbsp"
-    ],
-    "steps": [
-      "Soak rajma overnight and boil until soft.",
-      "Heat oil and temper cumin seeds.",
-      "Sauté onion, ginger-garlic paste and tomato until soft.",
-      "Add spices and boiled rajma with some water; simmer for 15 minutes.",
-      "Garnish with coriander and serve with rice."
-    ],
+    "ingredients": ["Kidney beans (rajma) – 1 cup / 200 g (soaked overnight)","Onion – 1 medium / ½ cup","Tomato – 2 medium / 1 cup","Ginger-garlic paste – 1 tsp","Cumin seeds – 1 tsp","Coriander powder – 1 tsp","Red chilli powder – ½ tsp","Garam masala – ½ tsp","Salt – to taste","Cooking oil – 1–2 tbsp"],
+    "steps": ["Soak rajma overnight and boil until soft.","Heat oil and temper cumin seeds.","Sauté onion, ginger-garlic paste and tomato until soft.","Add spices and boiled rajma with some water; simmer for 15 minutes.","Garnish with coriander and serve with rice."],
     "blog_url": ""
   },
   {
     "id": 35,
     "name": "Indian Malai Kofta Masala",
-    "category": "Indian",
+    "category": "indian",
     "diet": "veg",
-    "img": "View image search",
+    "img": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7",
     "prep": "30 min",
     "cook": "25 min",
     "time": "55 min",
     "serves": "2-4 people",
-    "ingredients": [
-      "Paneer – 1 cup / 150 g (grated)",
-      "Potato – 1 medium / 100 g (boiled and mashed)",
-      "Cornflour – 2 tbsp",
-      "Cream – 3 tbsp",
-      "Tomato puree – 1 cup",
-      "Cashew paste – 2 tbsp",
-      "Ginger-garlic paste – 1 tsp",
-      "Garam masala – ½ tsp",
-      "Salt – to taste",
-      "Cooking oil – for frying + 1–2 tbsp"
-    ],
-    "steps": [
-      "Mix paneer, potato, cornflour and salt; shape into koftas.",
-      "Deep fry koftas until golden; set aside.",
-      "Heat oil, sauté ginger-garlic paste and tomato puree.",
-      "Add cashew paste, cream and spices; simmer to make gravy.",
-      "Add koftas just before serving and garnish with coriander."
-    ],
+    "ingredients": ["Paneer – 1 cup / 150 g (grated)","Potato – 1 medium / 100 g (boiled and mashed)","Cornflour – 2 tbsp","Cream – 3 tbsp","Tomato puree – 1 cup","Cashew paste – 2 tbsp","Ginger-garlic paste – 1 tsp","Garam masala – ½ tsp","Salt – to taste","Cooking oil – for frying + 1–2 tbsp"],
+    "steps": ["Mix paneer, potato, cornflour and salt; shape into koftas.","Deep fry koftas until golden; set aside.","Heat oil, sauté ginger-garlic paste and tomato puree.","Add cashew paste, cream and spices; simmer to make gravy.","Add koftas just before serving and garnish with coriander."],
     "blog_url": ""
   }
 ]
