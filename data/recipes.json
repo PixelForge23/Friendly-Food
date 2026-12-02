@@ -288,5 +288,432 @@
       "Serve hot with naan or roti."
     ],
     "blog_url": ""
-  }
-]
+  },
+    {
+    "id": 11,
+    "name": "Masala Dosa",
+    "category": "south-indian-veg",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc",
+    "prep": "20 min",
+    "cook": "15 min",
+    "time": "35 min",
+    "serves": "2 people",
+    "ingredients": [
+      "2 cups – Dosa Batter",
+      "3 – Potatoes (boiled)",
+      "1 – Onion",
+      "1 tsp – Mustard Seeds",
+      "2 tbsp – Oil"
+    ],
+    "steps": [
+      "Heat oil and add mustard seeds.",
+      "Add onions and saute until golden.",
+      "Add turmeric and mashed potatoes.",
+      "Mix well and cook for 2 minutes.",
+      "Heat a dosa pan and pour batter.",
+      "Spread evenly and drizzle oil.",
+      "Place potato filling in center.",
+      "Fold and serve hot with chutney."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 12,
+    "name": "Chole Bhature",
+    "category": "north-indian-veg",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1626074353765-517a681e40be",
+    "prep": "25 min",
+    "cook": "20 min",
+    "time": "45 min",
+    "serves": "3 people",
+    "ingredients": [
+      "1 cup – Chickpeas (soaked)",
+      "2 – Onions",
+      "2 – Tomatoes",
+      "2 cups – Flour",
+      "1/2 cup – Yogurt"
+    ],
+    "steps": [
+      "Pressure cook chickpeas until soft.",
+      "Saute onions, tomatoes and spices.",
+      "Add chickpeas and simmer for 10 minutes.",
+      "Knead flour with yogurt and water.",
+      "Roll into small circles.",
+      "Deep fry until puffed and golden.",
+      "Serve hot with chole."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 13,
+    "name": "Mutton Rogan Josh",
+    "category": "mutton",
+    "diet": "nonveg",
+    "img": "https://images.unsplash.com/photo-1545247181-516773cae754",
+    "prep": "20 min",
+    "cook": "40 min",
+    "time": "60 min",
+    "serves": "4 people",
+    "ingredients": [
+      "500g – Mutton",
+      "2 – Onions",
+      "1 cup – Yogurt",
+      "2 tsp – Kashmiri Chilli Powder",
+      "1 tbsp – Garam Masala"
+    ],
+    "steps": [
+      "Marinate mutton with yogurt and spices.",
+      "Heat oil and fry onions until brown.",
+      "Add mutton and cook on high heat.",
+      "Add water and cover.",
+      "Cook on low heat for 40 minutes.",
+      "Add garam masala and mix.",
+      "Garnish with coriander.",
+      "Serve hot with rice."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 14,
+    "name": "Veg Fried Rice",
+    "category": "indo-chinese",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1603133872878-684f208fb84b",
+    "prep": "10 min",
+    "cook": "10 min",
+    "time": "20 min",
+    "serves": "2 people",
+    "ingredients": [
+      "2 cups – Cooked Rice",
+      "1 cup – Mixed Vegetables",
+      "2 tbsp – Soy Sauce",
+      "1 tsp – Vinegar",
+      "2 tbsp – Oil"
+    ],
+    "steps": [
+      "Heat oil in a wok.",
+      "Add vegetables and stir fry on high heat.",
+      "Add cooked rice and mix well.",
+      "Add soy sauce and vinegar.",
+      "Toss everything together.",
+      "Cook for 2 minutes.",
+      "Garnish with spring onions.",
+      "Serve hot."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 15,
+    "name": "Gulab Jamun",
+    "category": "indian-sweets",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1601050690597-df0568f70950",
+    "prep": "15 min",
+    "cook": "20 min",
+    "time": "35 min",
+    "serves": "4 people",
+    "ingredients": [
+      "1 cup – Milk Powder",
+      "2 tbsp – Flour",
+      "1/4 cup – Milk",
+      "1 cup – Sugar",
+      "2 cups – Water"
+    ],
+    "steps": [
+      "Mix milk powder, flour and milk into a dough.",
+      "Shape into small smooth balls.",
+      "Deep fry on low heat until golden.",
+      "Boil sugar and water to make syrup.",
+      "Add fried balls to warm syrup.",
+      "Let them soak for 15 minutes.",
+      "Garnish with pistachios.",
+      "Serve warm."
+    ],
+    "blog_url": ""
+  },
+    {
+    "id": 16,
+    "name": "Idli Sambar",
+    "category": "south-indian-veg",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc",
+    "prep": "15 min",
+    "cook": "20 min",
+    "time": "35 min",
+    "serves": "3 people",
+    "ingredients": [
+      "2 cups – Idli Batter",
+      "1 cup – Toor Dal",
+      "1 – Onion",
+      "1 tbsp – Sambar Powder",
+      "2 tbsp – Oil"
+    ],
+    "steps": [
+      "Steam idli batter in idli plates for 10 minutes.",
+      "Pressure cook toor dal until soft.",
+      "Heat oil and saute onions and tomatoes.",
+      "Add sambar powder and cooked dal.",
+      "Simmer for 10 minutes.",
+      "Garnish with coriander leaves.",
+      "Serve hot idlis with sambar."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 17,
+    "name": "Pav Bhaji",
+    "category": "street-food",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1606491956689-2ea866880c84",
+    "prep": "15 min",
+    "cook": "20 min",
+    "time": "35 min",
+    "serves": "3 people",
+    "ingredients": [
+      "3 – Potatoes (boiled)",
+      "1 cup – Mixed Vegetables",
+      "2 – Onions",
+      "2 tbsp – Pav Bhaji Masala",
+      "4 – Pav Buns"
+    ],
+    "steps": [
+      "Mash boiled potatoes and vegetables.",
+      "Heat butter and saute onions.",
+      "Add tomatoes and pav bhaji masala.",
+      "Add mashed vegetables and mix well.",
+      "Cook for 10 minutes.",
+      "Toast pav buns with butter.",
+      "Serve hot with chopped onions and lemon."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 18,
+    "name": "Fish Curry",
+    "category": "fish",
+    "diet": "nonveg",
+    "img": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2",
+    "prep": "15 min",
+    "cook": "20 min",
+    "time": "35 min",
+    "serves": "4 people",
+    "ingredients": [
+      "500g – Fish",
+      "1 cup – Coconut Milk",
+      "1 – Onion",
+      "1 tbsp – Ginger Garlic Paste",
+      "2 tsp – Red Chilli Powder"
+    ],
+    "steps": [
+      "Clean and marinate fish with turmeric and salt.",
+      "Heat oil and fry onions until golden.",
+      "Add ginger garlic paste and spices.",
+      "Add coconut milk and bring to boil.",
+      "Gently add fish pieces.",
+      "Cook for 10 minutes on low heat.",
+      "Garnish with curry leaves.",
+      "Serve hot with rice."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 19,
+    "name": "Egg Fried Rice",
+    "category": "egg",
+    "diet": "nonveg",
+    "img": "https://images.unsplash.com/photo-1603133872878-684f208fb84b",
+    "prep": "10 min",
+    "cook": "10 min",
+    "time": "20 min",
+    "serves": "2 people",
+    "ingredients": [
+      "2 cups – Cooked Rice",
+      "2 – Eggs",
+      "1 – Onion",
+      "2 tbsp – Soy Sauce",
+      "2 tbsp – Oil"
+    ],
+    "steps": [
+      "Heat oil and scramble eggs.",
+      "Add onions and saute.",
+      "Add cooked rice and mix well.",
+      "Add soy sauce and pepper.",
+      "Toss on high heat for 2 minutes.",
+      "Garnish with spring onions.",
+      "Serve hot."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 20,
+    "name": "Dal Tadka",
+    "category": "dal",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1546833999-b9f581a1996d",
+    "prep": "10 min",
+    "cook": "20 min",
+    "time": "30 min",
+    "serves": "3 people",
+    "ingredients": [
+      "1 cup – Toor Dal",
+      "1 – Onion",
+      "2 – Tomatoes",
+      "1 tsp – Cumin Seeds",
+      "2 tbsp – Ghee"
+    ],
+    "steps": [
+      "Pressure cook dal with turmeric.",
+      "Heat ghee and add cumin seeds.",
+      "Add onions and saute until golden.",
+      "Add tomatoes and cook until soft.",
+      "Add cooked dal and mix well.",
+      "Simmer for 5 minutes.",
+      "Garnish with coriander.",
+      "Serve hot with rice or roti."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 21,
+    "name": "Veg Manchurian",
+    "category": "indo-chinese",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1610192244261-3f33de3f55e4",
+    "prep": "20 min",
+    "cook": "15 min",
+    "time": "35 min",
+    "serves": "3 people",
+    "ingredients": [
+      "1 cup – Grated Cabbage",
+      "1/2 cup – Grated Carrot",
+      "1/2 cup – Flour",
+      "2 tbsp – Soy Sauce",
+      "2 tbsp – Oil"
+    ],
+    "steps": [
+      "Mix vegetables, flour and spices.",
+      "Shape into small balls.",
+      "Deep fry until golden and crispy.",
+      "Heat oil and saute garlic and onions.",
+      "Add soy sauce and water.",
+      "Add fried balls and toss well.",
+      "Serve hot as a snack."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 22,
+    "name": "Tomato Soup",
+    "category": "continental",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1547592166-23ac45744acd",
+    "prep": "10 min",
+    "cook": "15 min",
+    "time": "25 min",
+    "serves": "2 people",
+    "ingredients": [
+      "4 – Tomatoes",
+      "1 – Onion",
+      "2 cloves – Garlic",
+      "1 tbsp – Butter",
+      "1 tsp – Black Pepper"
+    ],
+    "steps": [
+      "Boil tomatoes, onion and garlic.",
+      "Blend into a smooth puree.",
+      "Heat butter in a pan.",
+      "Add puree and cook for 5 minutes.",
+      "Add water and bring to boil.",
+      "Season with salt and pepper.",
+      "Serve hot with croutons."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 23,
+    "name": "Chicken 65",
+    "category": "chicken",
+    "diet": "nonveg",
+    "img": "https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f",
+    "prep": "20 min",
+    "cook": "15 min",
+    "time": "35 min",
+    "serves": "3 people",
+    "ingredients": [
+      "500g – Chicken",
+      "2 tbsp – Curd",
+      "1 tsp – Red Chilli Powder",
+      "1 tbsp – Ginger Garlic Paste",
+      "2 tbsp – Oil"
+    ],
+    "steps": [
+      "Marinate chicken with curd and spices.",
+      "Rest for 30 minutes.",
+      "Deep fry until golden and crispy.",
+      "Heat oil and saute curry leaves.",
+      "Add fried chicken and toss.",
+      "Garnish with lemon juice.",
+      "Serve hot as a starter."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 24,
+    "name": "Mysore Pak",
+    "category": "indian-sweets",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1601050690597-df0568f70950",
+    "prep": "10 min",
+    "cook": "20 min",
+    "time": "30 min",
+    "serves": "4 people",
+    "ingredients": [
+      "1 cup – Gram Flour",
+      "1 cup – Ghee",
+      "2 cups – Sugar",
+      "1/2 cup – Water",
+      "1 tsp – Cardamom Powder"
+    ],
+    "steps": [
+      "Heat ghee and add gram flour.",
+      "Roast until golden and set aside.",
+      "Boil sugar and water to make syrup.",
+      "Add roasted flour and mix well.",
+      "Stir continuously until thick.",
+      "Pour into a greased tray.",
+      "Cool and cut into squares.",
+      "Serve as a sweet."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 25,
+    "name": "Banana Smoothie",
+    "category": "drinks",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888",
+    "prep": "5 min",
+    "cook": "0 min",
+    "time": "5 min",
+    "serves": "2 people",
+    "ingredients": [
+      "2 – Bananas",
+      "1 cup – Milk",
+      "2 tbsp – Honey",
+      "1/2 cup – Curd",
+      "1 tsp – Cardamom Powder"
+    ],
+    "steps": [
+      "Peel and chop bananas.",
+      "Add all ingredients to a blender.",
+      "Blend until smooth and creamy.",
+      "Pour into serving glasses.",
+      "Garnish with banana slices.",
+      "Serve chilled."
+    ],
+    "blog_url": ""
+  },
+]  
+  
