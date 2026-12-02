@@ -176,25 +176,31 @@ body {
 }
 
 /* =========================================
-   6. Read More Button (కొత్తగా యాడ్ చేసినది)
+   6. Read More Button (ఖచ్చితంగా కనిపించేలా)
    ========================================= */
 .read-more-btn {
-    display: inline-block;
-    margin-top: 15px;
-    padding: 8px 20px;
-    background-color: #2e7d32; /* మీ థీమ్ గ్రీన్ కలర్ */
-    color: white;
-    text-decoration: none;
-    border-radius: 20px;
-    font-size: 14px;
-    font-weight: 600;
-    transition: all 0.3s ease;
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    margin-top: 15px !important;
+    padding: 10px 25px !important;
+    background-color: #2e7d32 !important; 
+    color: #ffffff !important;
+    text-decoration: none !important;
+    border-radius: 25px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+    position: relative !important;
+    z-index: 999 !important;
+    border: none !important;
+    cursor: pointer !important;
 }
 
 .read-more-btn:hover {
-    background-color: #1b5e20;
-    transform: translateX(5px); /* కుడి వైపుకు కొంచెం కదులుతుంది */
-    box-shadow: 0 4px 10px rgba(46, 125, 50, 0.4);
+    background-color: #1b5e20 !important;
+    transform: translateX(5px) !important;
+    box-shadow: 0 4px 10px rgba(46, 125, 50, 0.4) !important;
 }
 
 /* =========================================
