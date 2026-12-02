@@ -1,4 +1,6 @@
-/* General Reset */
+/* =========================================
+   1. General Reset & Base Styles
+   ========================================= */
 * {
     margin: 0;
     padding: 0;
@@ -11,7 +13,9 @@ body {
     color: #333;
 }
 
-/* Navbar */
+/* =========================================
+   2. Navbar
+   ========================================= */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -48,7 +52,9 @@ body {
     color: #2e7d32;
 }
 
-/* Hero Section */
+/* =========================================
+   3. Hero Section
+   ========================================= */
 .hero {
     height: 80vh;
     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
@@ -91,7 +97,9 @@ body {
     transform: scale(1.05);
 }
 
-/* Recipe Section */
+/* =========================================
+   4. Recipe Section & Grid
+   ========================================= */
 .recipe-section {
     padding: 80px 50px;
     text-align: center;
@@ -113,14 +121,15 @@ body {
     font-size: 16px;
 }
 
-/* Grid Layout */
 .recipe-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 30px;
 }
 
-/* Recipe Card */
+/* =========================================
+   5. Recipe Card
+   ========================================= */
 .recipe-card {
     background: white;
     border-radius: 15px;
@@ -166,7 +175,31 @@ body {
     font-weight: bold;
 }
 
-/* Pagination */
+/* =========================================
+   6. Read More Button (కొత్తగా యాడ్ చేసినది)
+   ========================================= */
+.read-more-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 20px;
+    background-color: #2e7d32; /* మీ థీమ్ గ్రీన్ కలర్ */
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.read-more-btn:hover {
+    background-color: #1b5e20;
+    transform: translateX(5px); /* కుడి వైపుకు కొంచెం కదులుతుంది */
+    box-shadow: 0 4px 10px rgba(46, 125, 50, 0.4);
+}
+
+/* =========================================
+   7. Pagination
+   ========================================= */
 .pagination {
     margin-top: 50px;
     display: flex;
@@ -189,6 +222,9 @@ body {
     color: white;
 }
 
+/* =========================================
+   8. Footer
+   ========================================= */
 footer {
     text-align: center;
     padding: 20px;
