@@ -44,7 +44,7 @@ function renderRecipes(dataToRender, page) {
 }
 
 // ==========================================
-// 3. పేజినేషన్ బటన్స్ సృష్టించడం
+// 3. పేజినేషన్ బటన్స్
 // ==========================================
 function setupPagination(dataToPaginate) {
     const paginationContainer = document.getElementById('pagination');
@@ -65,56 +65,43 @@ function setupPagination(dataToPaginate) {
 }
 
 // ==========================================
-// 4. JSON డేటాను లోడ్ చేయడం (అసలు మార్పు ఇక్కడే)
+// 4. JSON నుండి డేటా లోడ్ చేయడం (అసలు ఫిక్స్ ఇక్కడే)
 // ==========================================
 async function loadRecipes() {
     try {
-        // మీ data/recipes.json ఫైల్ ని లోడ్ చేయడం
         const response = await fetch('data/recipes.json');
-        
-        if (!response.ok) {
-            throw new Error('JSON ఫైల్ లోడ్ అవ్వలేదు');
-        }
+        if (!response.ok) throw new Error('ఫైల్ దొరకలేదు');
         
         const data = await response.json();
-        
-        // JSON నుండి డేటా వచ్చింది
         allRecipes = data;
         filteredRecipes = allRecipes;
         
         console.log("✅ JSON నుండి లోడ్ అయ్యింది:", allRecipes.length, "రెసిపీలు");
         
     } catch (error) {
-        // ఎర్రర్ వస్తే కన్సోల్ లో చూపించడం
         console.error("❌ JSON లోడ్ ఎర్రర్:", error);
-        alert("recipes.json లోడ్ అవ్వలేదు. దయచేసి ఫైల్ పాత్ మరియు ఫార్మాట్ చెక్ చేయండి.");
+        alert("recipes.json లోడ్ అవ్వలేదు. ఫైల్ పాత్ చెక్ చేయండి.");
         return;
     }
     
-    // డేటా లోడ్ అయ్యాక రెండర్ చేయడం
     renderRecipes(filteredRecipes, currentPage);
     setupPagination(filteredRecipes);
 }
 
 // ==========================================
-// 5. ఇనిషియల్ లోడ్ & సెర్చ్ లాజిక్
+// 5. ఇనిషియల్ లోడ్ & సెర్చ్
 // ==========================================
 document.addEventListener('DOMContentLoaded', () => {
-    // మొదట JSON డేటాను లోడ్ చేయడం
-    loadRecipes();
+    loadRecipes(); // మొదట JSON లోడ్ చేయడం
 
-    // సెర్చ్ ఇన్‌పుట్ లాజిక్
     const searchInput = document.getElementById('searchInput');
-    
     if (searchInput) {
         searchInput.addEventListener('input', function(e) {
             const searchTerm = e.target.value.toLowerCase();
-            
             filteredRecipes = allRecipes.filter(recipe => 
                 recipe.name.toLowerCase().includes(searchTerm) || 
                 recipe.category.toLowerCase().includes(searchTerm)
             );
-            
             currentPage = 1; 
             renderRecipes(filteredRecipes, currentPage);
             setupPagination(filteredRecipes);
