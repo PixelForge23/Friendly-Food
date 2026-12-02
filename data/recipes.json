@@ -26,7 +26,7 @@
       "Garnish with coriander leaves.",
       "Serve hot with rice or roti."
     ],
-    "blog_url": https://namiverse1.blogspot.com/2026/11/what-is-law-complete-indian-law.html
+    "blog_url": "https://namiverse1.blogspot.com/2026/11/what-is-law-complete-indian-law.html"
   },
   {
     "id": 2,
@@ -56,9 +56,8 @@
       "Serve hot with herbs."
     ],
     "blog_url": "https://yourblogname.blogspot.com/2024/05/creamy-pasta.html"
-  }
+  },
 ]
-[
   {
     "id": 1,
     "name": "Spicy Chicken Curry",
