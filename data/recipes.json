@@ -58,3 +58,295 @@
     "blog_url": "https://yourblogname.blogspot.com/2024/05/creamy-pasta.html"
   }
 ]
+[
+  {
+    "id": 1,
+    "name": "Spicy Chicken Curry",
+    "category": "chicken",
+    "diet": "nonveg",
+    "img": "https://images.unsplash.com/photo-1565557623262-b51c2513a641",
+    "prep": "15 min",
+    "cook": "15 min",
+    "time": "30 min",
+    "serves": "4 people",
+    "ingredients": [
+      "500g – Chicken",
+      "2 – Onions",
+      "1 tbsp – Ginger Garlic Paste",
+      "2 tsp – Red Chilli Powder",
+      "1 cup – Curd"
+    ],
+    "steps": [
+      "Marinate the chicken with curd and spices.",
+      "Heat oil in a pan and add onions.",
+      "Add ginger garlic paste and saute.",
+      "Add tomatoes and cook until soft.",
+      "Add the marinated chicken and mix well.",
+      "Cover and cook for 15 minutes.",
+      "Garnish with coriander leaves.",
+      "Serve hot with rice or roti."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 2,
+    "name": "Creamy Pasta",
+    "category": "italian",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9",
+    "prep": "10 min",
+    "cook": "10 min",
+    "time": "20 min",
+    "serves": "2 people",
+    "ingredients": [
+      "200g – Pasta",
+      "1 cup – Milk",
+      "2 tbsp – Butter",
+      "1 tbsp – Flour",
+      "1/2 cup – Cheese"
+    ],
+    "steps": [
+      "Boil pasta in salted water.",
+      "Melt butter in a pan.",
+      "Add flour and cook for 1 minute.",
+      "Pour milk slowly and stir continuously.",
+      "Add cheese and mix until smooth.",
+      "Add boiled pasta to the sauce.",
+      "Mix well and cook for 2 minutes.",
+      "Serve hot with herbs."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 3,
+    "name": "Veggie Burger",
+    "category": "snacks",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd",
+    "prep": "20 min",
+    "cook": "10 min",
+    "time": "30 min",
+    "serves": "2 people",
+    "ingredients": [
+      "2 – Burger Buns",
+      "1 – Potato (boiled & mashed)",
+      "1/2 cup – Bread Crumbs",
+      "1 tsp – Chilli Powder",
+      "2 tbsp – Oil"
+    ],
+    "steps": [
+      "Mix mashed potato, bread crumbs and spices.",
+      "Shape into patties.",
+      "Shallow fry patties until golden.",
+      "Slice buns and toast lightly.",
+      "Place patty on bun.",
+      "Add lettuce and tomato slices.",
+      "Top with cheese and sauces.",
+      "Cover with top bun and serve."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 4,
+    "name": "Avocado Salad",
+    "category": "healthy",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd",
+    "prep": "10 min",
+    "cook": "0 min",
+    "time": "10 min",
+    "serves": "2 people",
+    "ingredients": [
+      "2 – Avocados",
+      "1 – Tomato",
+      "1 – Onion",
+      "1 tbsp – Lemon Juice",
+      "1 tsp – Black Pepper"
+    ],
+    "steps": [
+      "Chop avocado, tomato and onion.",
+      "Add all ingredients to a bowl.",
+      "Drizzle lemon juice.",
+      "Sprinkle salt and pepper.",
+      "Toss gently to mix.",
+      "Garnish with fresh herbs.",
+      "Chill for 5 minutes.",
+      "Serve fresh."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 5,
+    "name": "Beef Steak",
+    "category": "continental",
+    "diet": "nonveg",
+    "img": "https://images.unsplash.com/photo-1600891964092-4316c288032e",
+    "prep": "15 min",
+    "cook": "10 min",
+    "time": "25 min",
+    "serves": "2 people",
+    "ingredients": [
+      "500g – Beef Steak",
+      "2 tbsp – Olive Oil",
+      "1 tsp – Black Pepper",
+      "2 cloves – Garlic",
+      "1 tbsp – Butter"
+    ],
+    "steps": [
+      "Season steak with salt and pepper.",
+      "Heat olive oil in a pan.",
+      "Add garlic and saute.",
+      "Place steak in hot pan.",
+      "Cook 4 minutes each side.",
+      "Add butter and baste steak.",
+      "Rest steak for 5 minutes.",
+      "Slice and serve with sauce."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 6,
+    "name": "Sushi Platter",
+    "category": "thai",
+    "diet": "nonveg",
+    "img": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c",
+    "prep": "30 min",
+    "cook": "10 min",
+    "time": "40 min",
+    "serves": "3 people",
+    "ingredients": [
+      "2 cups – Sushi Rice",
+      "1 cup – Rice Vinegar",
+      "200g – Salmon",
+      "1 – Cucumber",
+      "4 sheets – Nori"
+    ],
+    "steps": [
+      "Cook sushi rice and cool it.",
+      "Mix rice with vinegar.",
+      "Slice salmon and cucumber.",
+      "Place nori on bamboo mat.",
+      "Spread rice over nori.",
+      "Add salmon and cucumber.",
+      "Roll tightly using mat.",
+      "Slice and serve with soy sauce."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 7,
+    "name": "Pancakes",
+    "category": "breakfast",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445",
+    "prep": "10 min",
+    "cook": "5 min",
+    "time": "15 min",
+    "serves": "2 people",
+    "ingredients": [
+      "1 cup – Flour",
+      "1 – Egg",
+      "1 cup – Milk",
+      "2 tbsp – Sugar",
+      "1 tsp – Baking Powder"
+    ],
+    "steps": [
+      "Mix flour, sugar and baking powder.",
+      "Add egg and milk.",
+      "Whisk until smooth batter.",
+      "Heat a non-stick pan.",
+      "Pour a ladle of batter.",
+      "Cook until bubbles appear.",
+      "Flip and cook other side.",
+      "Serve with honey or syrup."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 8,
+    "name": "Chocolate Cake",
+    "category": "desserts",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1578985545062-69928b1d9587",
+    "prep": "20 min",
+    "cook": "30 min",
+    "time": "50 min",
+    "serves": "6 people",
+    "ingredients": [
+      "2 cups – Flour",
+      "1 cup – Sugar",
+      "1/2 cup – Cocoa Powder",
+      "2 – Eggs",
+      "1 cup – Milk"
+    ],
+    "steps": [
+      "Preheat oven to 180°C.",
+      "Mix dry ingredients together.",
+      "Add eggs and milk.",
+      "Beat until smooth batter.",
+      "Pour into greased cake tin.",
+      "Bake for 30 minutes.",
+      "Cool and slice the cake.",
+      "Serve with chocolate frosting."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 9,
+    "name": "Chicken Biryani",
+    "category": "biryani",
+    "diet": "nonveg",
+    "img": "https://images.unsplash.com/photo-1589302168068-964664d93dc0",
+    "prep": "20 min",
+    "cook": "30 min",
+    "time": "50 min",
+    "serves": "4 people",
+    "ingredients": [
+      "500g – Chicken",
+      "2 cups – Basmati Rice",
+      "1 cup – Yogurt",
+      "2 – Onions (fried)",
+      "1 tbsp – Biryani Masala"
+    ],
+    "steps": [
+      "Marinate chicken with yogurt and spices.",
+      "Soak rice for 30 minutes.",
+      "Fry onions until golden.",
+      "Cook chicken in a pot.",
+      "Boil rice until 70% done.",
+      "Layer rice over chicken.",
+      "Cover and cook on low heat.",
+      "Garnish with mint and serve."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 10,
+    "name": "Paneer Butter Masala",
+    "category": "paneer",
+    "diet": "veg",
+    "img": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7",
+    "prep": "15 min",
+    "cook": "20 min",
+    "time": "35 min",
+    "serves": "3 people",
+    "ingredients": [
+      "250g – Paneer",
+      "2 – Tomatoes",
+      "1 – Onion",
+      "2 tbsp – Butter",
+      "1/2 cup – Cream"
+    ],
+    "steps": [
+      "Boil tomatoes and onions.",
+      "Blend into a smooth paste.",
+      "Heat butter in a pan.",
+      "Add paste and cook for 5 minutes.",
+      "Add cream and mix well.",
+      "Add paneer cubes.",
+      "Cook for 5 minutes.",
+      "Serve hot with naan or roti."
+    ],
+    "blog_url": ""
+  }
+]
