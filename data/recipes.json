@@ -714,5 +714,313 @@
       "Serve chilled."
     ],
     "blog_url": ""
+  },
+  {
+    "id": 26,
+    "name": "Indian Shahi Paneer Masala",
+    "category": "Indian",
+    "diet": "veg",
+    "img": "View image search",
+    "prep": "15 min",
+    "cook": "25 min",
+    "time": "40 min",
+    "serves": "2-4 people",
+    "ingredients": [
+      "Paneer – 2 cups / 300 g",
+      "Cashew paste – 2 tbsp",
+      "Cream – 2 tbsp",
+      "Tomato – 2 medium / 1 cup",
+      "Ginger-garlic paste – 1 tsp",
+      "Garam masala – ½ tsp",
+      "Red chilli powder – ½ tsp",
+      "Salt – to taste",
+      "Water or stock – as required",
+      "Cooking oil – 1–2 tbsp"
+    ],
+    "steps": [
+      "Sauté ginger-garlic paste and tomato until soft.",
+      "Blend into a smooth puree and strain.",
+      "Return to pan, add cashew paste and spices; simmer.",
+      "Add paneer cubes and cream; simmer briefly.",
+      "Garnish with coriander and serve hot with naan."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 27,
+    "name": "Indian Tandoori Chicken Masala",
+    "category": "Indian",
+    "diet": "nonveg",
+    "img": "View image search",
+    "prep": "30 min",
+    "cook": "25 min",
+    "time": "55 min",
+    "serves": "2-4 people",
+    "ingredients": [
+      "Chicken – 2 cups / 300 g",
+      "Yogurt – ½ cup",
+      "Tandoori masala – 2 tsp",
+      "Ginger-garlic paste – 1 tsp",
+      "Lemon juice – 1 tbsp",
+      "Red chilli powder – 1 tsp",
+      "Salt – to taste",
+      "Cooking oil – 1–2 tbsp"
+    ],
+    "steps": [
+      "Marinate chicken with yogurt, tandoori masala, ginger-garlic paste, lemon juice and salt for 30 minutes.",
+      "Heat oil in a pan or grill.",
+      "Cook chicken until charred and fully cooked.",
+      "Serve hot with mint chutney and onion rings."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 28,
+    "name": "Indian Dal Makhani Masala",
+    "category": "Indian",
+    "diet": "veg",
+    "img": "View image search",
+    "prep": "15 min",
+    "cook": "40 min",
+    "time": "55 min",
+    "serves": "2-4 people",
+    "ingredients": [
+      "Black lentils – 1 cup / 200 g",
+      "Kidney beans – ½ cup / 100 g",
+      "Butter – 2 tbsp",
+      "Cream – 2 tbsp",
+      "Tomato puree – 1 cup",
+      "Ginger-garlic paste – 1 tsp",
+      "Garam masala – ½ tsp",
+      "Red chilli powder – ½ tsp",
+      "Salt – to taste",
+      "Water – as required"
+    ],
+    "steps": [
+      "Soak lentils and kidney beans overnight; boil until soft.",
+      "Heat butter, sauté ginger-garlic paste and tomato puree.",
+      "Add spices and boiled lentils; simmer for 20 minutes.",
+      "Stir in cream and butter; simmer briefly.",
+      "Garnish with coriander and serve with roti."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 29,
+    "name": "Indian Methi Malai Chicken Masala",
+    "category": "Indian",
+    "diet": "nonveg",
+    "img": "View image search",
+    "prep": "20 min",
+    "cook": "25 min",
+    "time": "45 min",
+    "serves": "2-4 people",
+    "ingredients": [
+      "Chicken – 2 cups / 300 g",
+      "Fenugreek leaves (methi) – ½ cup",
+      "Cream – 2 tbsp",
+      "Onion – 1 medium / ½ cup",
+      "Ginger-garlic paste – 1 tsp",
+      "Garam masala – ½ tsp",
+      "Turmeric – ½ tsp",
+      "Salt – to taste",
+      "Water or stock – as required",
+      "Cooking oil – 1–2 tbsp"
+    ],
+    "steps": [
+      "Sauté onion and ginger-garlic paste until golden.",
+      "Add chicken and spices; cook until sealed.",
+      "Add methi leaves and a little water; cook until chicken is tender.",
+      "Stir in cream and simmer briefly.",
+      "Garnish with coriander and serve hot."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 30,
+    "name": "Indian Aloo Gobi Masala",
+    "category": "Indian",
+    "diet": "veg",
+    "img": "View image search",
+    "prep": "15 min",
+    "cook": "20 min",
+    "time": "35 min",
+    "serves": "2-4 people",
+    "ingredients": [
+      "Potato – 1 cup / 150 g",
+      "Cauliflower – 1 cup / 150 g",
+      "Onion – 1 medium / ½ cup",
+      "Tomato – 1 medium / ½ cup",
+      "Turmeric – ½ tsp",
+      "Cumin seeds – 1 tsp",
+      "Garam masala – ½ tsp",
+      "Salt – to taste",
+      "Cooking oil – 1–2 tbsp",
+      "Fresh coriander – for garnish"
+    ],
+    "steps": [
+      "Heat oil and temper cumin seeds.",
+      "Add onion and sauté until golden.",
+      "Add potato and cauliflower; cook for 5 minutes.",
+      "Add tomato, turmeric and salt; cover and cook until tender.",
+      "Sprinkle garam masala and garnish with coriander."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 31,
+    "name": "Indian Prawn Masala",
+    "category": "Indian",
+    "diet": "nonveg",
+    "img": "View image search",
+    "prep": "15 min",
+    "cook": "15 min",
+    "time": "30 min",
+    "serves": "2-4 people",
+    "ingredients": [
+      "Prawns – 2 cups / 300 g",
+      "Onion – 1 medium / ½ cup",
+      "Tomato – 1 medium / ½ cup",
+      "Ginger-garlic paste – 1 tsp",
+      "Red chilli powder – 1 tsp",
+      "Turmeric – ½ tsp",
+      "Curry leaves – 1 sprig",
+      "Salt – to taste",
+      "Cooking oil – 1–2 tbsp",
+      "Lemon juice – 1 tbsp"
+    ],
+    "steps": [
+      "Marinate prawns with turmeric, chilli powder and salt.",
+      "Heat oil, add curry leaves and onion; sauté until golden.",
+      "Add ginger-garlic paste and tomato; cook until soft.",
+      "Add prawns and cook for 5–7 minutes until done.",
+      "Finish with lemon juice and garnish with coriander."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 32,
+    "name": "Indian Baingan Bharta Masala",
+    "category": "Indian",
+    "diet": "veg",
+    "img": "View image search",
+    "prep": "20 min",
+    "cook": "25 min",
+    "time": "45 min",
+    "serves": "2-4 people",
+    "ingredients": [
+      "Brinjal (eggplant) – 2 large / 500 g",
+      "Onion – 1 medium / ½ cup",
+      "Tomato – 2 medium / 1 cup",
+      "Green chilli – 1–2",
+      "Ginger-garlic paste – 1 tsp",
+      "Cumin seeds – 1 tsp",
+      "Garam masala – ½ tsp",
+      "Salt – to taste",
+      "Cooking oil – 1–2 tbsp",
+      "Fresh coriander – for garnish"
+    ],
+    "steps": [
+      "Roast brinjal over flame until skin is charred; peel and mash.",
+      "Heat oil and temper cumin seeds.",
+      "Sauté onion, green chilli and ginger-garlic paste.",
+      "Add tomato and cook until soft.",
+      "Add mashed brinjal, salt and garam masala; cook for 5–7 minutes.",
+      "Garnish with coriander and serve with roti."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 33,
+    "name": "Indian Kadai Chicken Masala",
+    "category": "Indian",
+    "diet": "nonveg",
+    "img": "View image search",
+    "prep": "20 min",
+    "cook": "25 min",
+    "time": "45 min",
+    "serves": "2-4 people",
+    "ingredients": [
+      "Chicken – 2 cups / 300 g",
+      "Bell peppers – ½ cup (cubed)",
+      "Onion – 1 medium / ½ cup",
+      "Tomato – 1 medium / ½ cup",
+      "Ginger-garlic paste – 1 tsp",
+      "Coriander seeds – 1 tsp (crushed)",
+      "Red chilli powder – 1 tsp",
+      "Garam masala – ½ tsp",
+      "Salt – to taste",
+      "Cooking oil – 1–2 tbsp"
+    ],
+    "steps": [
+      "Heat oil and sauté onion until golden.",
+      "Add ginger-garlic paste, tomato and spices; cook until oil separates.",
+      "Add chicken and cook until sealed.",
+      "Add bell peppers and a splash of water; cover and cook until chicken is tender.",
+      "Sprinkle garam masala and garnish with coriander."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 34,
+    "name": "Indian Rajma Masala",
+    "category": "Indian",
+    "diet": "veg",
+    "img": "View image search",
+    "prep": "15 min (plus soaking)",
+    "cook": "30 min",
+    "time": "45 min",
+    "serves": "2-4 people",
+    "ingredients": [
+      "Kidney beans (rajma) – 1 cup / 200 g",
+      "Onion – 1 medium / ½ cup",
+      "Tomato – 2 medium / 1 cup",
+      "Ginger-garlic paste – 1 tsp",
+      "Cumin seeds – 1 tsp",
+      "Coriander powder – 1 tsp",
+      "Red chilli powder – ½ tsp",
+      "Garam masala – ½ tsp",
+      "Salt – to taste",
+      "Cooking oil – 1–2 tbsp"
+    ],
+    "steps": [
+      "Soak rajma overnight and boil until soft.",
+      "Heat oil and temper cumin seeds.",
+      "Sauté onion, ginger-garlic paste and tomato until soft.",
+      "Add spices and boiled rajma with some water; simmer for 15 minutes.",
+      "Garnish with coriander and serve with rice."
+    ],
+    "blog_url": ""
+  },
+  {
+    "id": 35,
+    "name": "Indian Malai Kofta Masala",
+    "category": "Indian",
+    "diet": "veg",
+    "img": "View image search",
+    "prep": "30 min",
+    "cook": "25 min",
+    "time": "55 min",
+    "serves": "2-4 people",
+    "ingredients": [
+      "Paneer – 1 cup / 150 g (grated)",
+      "Potato – 1 medium / 100 g (boiled and mashed)",
+      "Cornflour – 2 tbsp",
+      "Cream – 3 tbsp",
+      "Tomato puree – 1 cup",
+      "Cashew paste – 2 tbsp",
+      "Ginger-garlic paste – 1 tsp",
+      "Garam masala – ½ tsp",
+      "Salt – to taste",
+      "Cooking oil – for frying + 1–2 tbsp"
+    ],
+    "steps": [
+      "Mix paneer, potato, cornflour and salt; shape into koftas.",
+      "Deep fry koftas until golden; set aside.",
+      "Heat oil, sauté ginger-garlic paste and tomato puree.",
+      "Add cashew paste, cream and spices; simmer to make gravy.",
+      "Add koftas just before serving and garnish with coriander."
+    ],
+    "blog_url": ""
   }
 ]
