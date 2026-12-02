@@ -289,7 +289,7 @@
     ],
     "blog_url": ""
   },
-    {
+  {
     "id": 11,
     "name": "Masala Dosa",
     "category": "south-indian-veg",
@@ -433,7 +433,7 @@
     ],
     "blog_url": ""
   },
-    {
+  {
     "id": 16,
     "name": "Idli Sambar",
     "category": "south-indian-veg",
@@ -715,5 +715,4 @@
     ],
     "blog_url": ""
   }
-]  
-  
+]
