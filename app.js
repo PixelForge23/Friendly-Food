@@ -2,12 +2,12 @@
 // 1. డేటా వేరియబుల్స్
 // ==========================================
 let allRecipes = [];
-let filteredRecipes = []; // సెర్చ్ కోసం ప్రత్యేక వేరియబుల్
+let filteredRecipes = [];
 let currentPage = 1;
 const itemsPerPage = 8;
 
 // ==========================================
-// 2. డమ్మీ డేటా
+// 2. డమ్మీ డేటా (బ్యాకప్ కోసం మాత్రమే)
 // ==========================================
 const dummyData = [
     { id: 1, name: "Spicy Chicken Curry", category: "Indian", img: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60", time: "30 min", blog_url: "https://yourblogname.blogspot.com/2024/05/spicy-chicken-curry.html" },
@@ -19,10 +19,6 @@ const dummyData = [
     { id: 7, name: "Pancakes", category: "Breakfast", img: "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60", time: "15 min", blog_url: "#" },
     { id: 8, name: "Chocolate Cake", category: "Dessert", img: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60", time: "45 min", blog_url: "#" }
 ];
-
-// ఇక్కడ మీరు 4000 రెసిపీల డేటాను లోడ్ చేయవచ్చు (fetch ద్వారా)
-allRecipes = dummyData; 
-filteredRecipes = allRecipes; // మొదట్లో అన్నీ చూపించడానికి
 
 // ==========================================
 // 3. రెసిపీలను రెండర్ చేసే ఫంక్షన్
@@ -83,12 +79,47 @@ function setupPagination(dataToPaginate) {
 }
 
 // ==========================================
-// 5. ఇనిషియల్ లోడ్ & సెర్చ్ లాజిక్
+// 5. JSON డేటాను లోడ్ చేయడం (అసలు మార్పు ఇక్కడే)
 // ==========================================
-document.addEventListener('DOMContentLoaded', () => {
-    // మొదట్లో అన్ని రెసిపీలను చూపించడం
+async function loadRecipes() {
+    try {
+        // మీ data/recipes.json ఫైల్ ని లోడ్ చేయడం
+        const response = await fetch('data/recipes.json');
+        
+        if (!response.ok) {
+            throw new Error('JSON ఫైల్ లోడ్ అవ్వలేదు');
+        }
+        
+        const data = await response.json();
+        
+        // JSON లో డేటా ఉంటే దాన్ని వాడండి, లేకపోతే dummyData వాడండి
+        if (Array.isArray(data) && data.length > 0) {
+            allRecipes = data;
+            console.log("JSON నుండి లోడ్ అయ్యింది:", allRecipes.length, "రెసిపీలు");
+        } else {
+            allRecipes = dummyData;
+            console.log("JSON ఖాళీగా ఉంది, dummyData వాడుతున్నాము");
+        }
+    } catch (error) {
+        // ఏదైనా ఎర్రర్ వస్తే dummyData వాడండి
+        console.error("JSON లోడ్ ఎర్రర్:", error);
+        console.log("బ్యాకప్ గా dummyData వాడుతున్నాము");
+        allRecipes = dummyData;
+    }
+    
+    filteredRecipes = allRecipes;
+    
+    // డేటా లోడ్ అయ్యాక రెండర్ చేయడం
     renderRecipes(filteredRecipes, currentPage);
     setupPagination(filteredRecipes);
+}
+
+// ==========================================
+// 6. ఇనిషియల్ లోడ్ & సెర్చ్ లాజిక్
+// ==========================================
+document.addEventListener('DOMContentLoaded', () => {
+    // మొదట JSON డేటాను లోడ్ చేయడం
+    loadRecipes();
 
     // సెర్చ్ ఇన్‌పుట్ లాజిక్
     const searchInput = document.getElementById('searchInput');
@@ -97,13 +128,11 @@ document.addEventListener('DOMContentLoaded', () => {
         searchInput.addEventListener('input', function(e) {
             const searchTerm = e.target.value.toLowerCase();
             
-            // allRecipes లో ఉన్నవాటిని ఫిల్టర్ చేయడం
             filteredRecipes = allRecipes.filter(recipe => 
                 recipe.name.toLowerCase().includes(searchTerm) || 
                 recipe.category.toLowerCase().includes(searchTerm)
             );
             
-            // సెర్చ్ చేసినప్పుడు పేజీ 1 కి రీసెట్ అవ్వాలి
             currentPage = 1; 
             renderRecipes(filteredRecipes, currentPage);
             setupPagination(filteredRecipes);
