@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Recipe 1",
+    "category": "Category",
+    "img": "image_url",
+    "time": "30 min"
+  },
+  {
+    "id": 2,
+    "name": "Recipe 2",
+    ...
+  }
+]
