@@ -1,159 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="Friendly Food — a free 4,000 recipe cookbook. Indian, Chinese, Italian and more. No sign up, no login, no payment." />
-<meta name="theme-color" content="#e0561a" />
-<title>Friendly Food — Free Recipe Cookbook</title>
-<link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I AM CHEEF - Premium Recipes</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- ఐకాన్స్ కోసం -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
 
-<a class="skip-link" href="#main">Skip to recipes</a>
-
-<header class="site-header">
-  <div class="wrap header-inner">
-    <button class="brand" type="button" data-view="home">
-      <span class="brand-mark" aria-hidden="true">FF</span>
-      <span>Friendly Food<small>Free recipe cookbook</small></span>
-    </button>
-
-    <nav class="header-nav" aria-label="Main">
-      <button class="nav-btn active" type="button" data-view="home">Home</button>
-      <button class="nav-btn" type="button" data-view="menu">Menu</button>
-      <button class="nav-btn" type="button" data-view="favs">
-        Favourites <span class="fav-count" id="favCount" hidden>0</span>
-      </button>
-      <button class="nav-btn search-btn" type="button" id="headerSearch" aria-label="Search recipes">Search</button>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">I AM CHEEF</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Recipes</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
     </nav>
-  </div>
-</header>
 
-<main id="main" class="wrap">
-
-  <!-- ============ HOME ============ -->
-  <div class="view" id="view-home">
-    <section class="hero">
-      <span class="free-badge">100% free · no sign up · no login</span>
-      <h1>Friendly Food — the <span class="accent">free</span> recipe cookbook</h1>
-      <p class="lede">
-        Exact ingredient quantities, honest timings, clear numbered steps.
-        Vegetarian and non-vegetarian, Indian and international — all in one place.
-      </p>
-
-      <form class="search-box" id="homeSearchForm" role="search">
-        <input type="search" id="homeSearchInput" placeholder="Search recipes or ingredients…"
-               aria-label="Search recipes" autocomplete="off" />
-        <button class="clear-btn" type="button" id="homeClear" aria-label="Clear search">✕</button>
-        <button class="btn" type="submit">Search</button>
-      </form>
-
-      <div class="counters" id="counters">
-        <div class="counter"><b>—</b><span>Total recipes</span></div>
-        <div class="counter"><b>—</b><span>Vegetarian</span></div>
-        <div class="counter"><b>—</b><span>Non-vegetarian</span></div>
-      </div>
-    </section>
-
-    <section aria-labelledby="catTitle">
-      <h2 id="catTitle">Browse by category</h2>
-      <p class="section-sub">Thirty categories, from North Indian vegetarian to continental bakes.</p>
-      <div class="cat-grid" id="catGrid"></div>
-    </section>
-
-    <section aria-labelledby="popTitle">
-      <h2 id="popTitle">Popular right now</h2>
-      <p class="section-sub">Reader favourites from across the cookbook.</p>
-      <div class="recipes" id="popularGrid"></div>
-    </section>
-
-    <section aria-labelledby="newTitle">
-      <h2 id="newTitle">Recently added</h2>
-      <p class="section-sub">The newest recipes in the collection.</p>
-      <div class="recipes" id="recentGrid"></div>
-      <div style="margin-top:20px">
-        <button class="btn btn--ghost" type="button" data-view="menu">See the full menu →</button>
-      </div>
-    </section>
-  </div>
-
-  <!-- ============ MENU ============ -->
-  <div class="view" id="view-menu" hidden>
-    <div class="menu-head">
-      <h1>Full menu</h1>
-      <p class="lede" id="menuCount">Loading recipes…</p>
-
-      <form class="search-box" id="menuSearchForm" role="search">
-        <input type="search" id="menuSearchInput" placeholder="Search recipes or ingredients…"
-               aria-label="Search recipes" autocomplete="off" />
-        <button class="clear-btn" type="button" id="menuClear" aria-label="Clear search">✕</button>
-        <button class="btn" type="submit">Search</button>
-      </form>
-
-      <div class="chips" id="chipBar" role="group" aria-label="Filter by category"></div>
-
-      <div class="menu-tools">
-        <div class="chips chips--diet" id="dietBar" role="group" aria-label="Filter by diet">
-          <button class="chip active" type="button" data-diet="all">All diets</button>
-          <button class="chip" type="button" data-diet="veg">Vegetarian</button>
-          <button class="chip" type="button" data-diet="nonveg">Non-vegetarian</button>
+    <!-- Hero Section (మీరు అడిగిన ప్రీమియం లుక్) -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Welcome to <span class="highlight">I AM CHEEF</span></h1>
+            <p>Discover 4000+ Premium Recipes from Around the World</p>
+            <a href="#recipes" class="btn-primary">Explore Recipes</a>
         </div>
-        <label class="sort-wrap">
-          <span>Sort</span>
-          <select id="sortSelect">
-            <option value="id">Default</option>
-            <option value="az">A – Z</option>
-            <option value="za">Z – A</option>
-          </select>
-        </label>
-      </div>
-    </div>
+    </header>
 
-    <div id="menuResults"></div>
+    <!-- Recipes Grid Section -->
+    <section id="recipes" class="recipe-section">
+        <h2 class="section-title">Our Premium Recipes</h2>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search recipes...">
+        </div>
+        
+        <!-- ఇక్కడ రెసిపీలు వస్తాయి -->
+        <div class="recipe-grid" id="recipeContainer">
+            <!-- JS ద్వారా డేటా లోడ్ అవుతుంది -->
+        </div>
+        
+        <!-- పేజినేషన్ బటన్స్ -->
+        <div class="pagination" id="pagination"></div>
+    </section>
 
-    <div class="load-more-wrap">
-      <button class="btn" type="button" id="loadMore" hidden>Load more recipes</button>
-    </div>
-  </div>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 I AM CHEEF. All Rights Reserved.</p>
+    </footer>
 
-  <!-- ============ FAVOURITES ============ -->
-  <div class="view" id="view-favs" hidden>
-    <div class="menu-head">
-      <h1>Your favourites</h1>
-      <p class="lede" id="favCountText">Saved on this device only. No account needed.</p>
-    </div>
-    <div id="favResults"></div>
-  </div>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <span class="free-note">Always free</span>
-    <nav aria-label="Footer">
-      <a href="#" data-view="home">Home</a>
-      <a href="#" data-view="menu">Menu</a>
-      <a href="#" data-view="favs">Favourites</a>
-    </nav>
-    <p>© <span id="year">2025</span> Friendly Food. Free to read, free to cook, free to share.</p>
-    <p>No account needed. No payment. Ever.</p>
-  </div>
-</footer>
-
-<button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
-
-<!-- ============ RECIPE MODAL ============ -->
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal-sheet" id="modalSheet">
-    <div class="modal-bar">
-      <span>Recipe</span>
-      <button class="close-btn" type="button" id="modalClose" aria-label="Close recipe">✕</button>
-    </div>
-    <div class="modal-body" id="modalBody"></div>
-  </div>
-</div>
-
-<script src="app.js" defer></script>
+    <script src="app.js"></script>
 </body>
 </html>
